@@ -1,16 +1,16 @@
-.demo{display:grid;gap:14px}
 .voucher+.voucher{border-top:1px solid #344458;margin-top:20px;padding-top:20px}
 .info{margin-top:14px;padding-top:10px;border-top:1px solid #293648;color:#c2cfe1}
 .info strong{display:block;color:#edc47d}
 .hl-mult{color:#ff887e}
 .hl-chips{color:#79bdff}
-details{border-bottom:1px solid #293648;padding:9px 0}
-summary{cursor:pointer;color:#bdcfe5}
+
+
 .scroll{overflow:auto}
 table{width:100%;text-align:left;border-collapse:collapse}
 td,th{padding:8px;border-bottom:1px solid #293648}
 section p{max-width:100ch;margin:10px 0}
 aside{flex-wrap:wrap}
 article p{margin:0}
-#demo{margin:24px 0 10px}
+
 main{--card-color:#ffd072}
+main .searchrow{grid-template-columns:minmax(0,1fr)}

@@ -1,10 +1,32 @@
 (() => {
   const menu = document.querySelector('header .core')
   const embedded = window !== parent && new URLSearchParams(location.search).get('embedded') === '1'
+  const panel = document.querySelector('.page-scroll')
+  function resetPage() {
+    const input = panel.querySelector('.lookup input')
+    if (input) {
+      panel.querySelectorAll('#tools .group button[aria-pressed="true"]').forEach(button => {
+        button.setAttribute('aria-pressed', 'false')
+      })
+      input.value = ''
+      input.dispatchEvent(new Event('input', { bubbles: true }))
+    }
+    panel.scrollTo({top:0, left:0, behavior:'instant'})
+  }
+  if (panel && !embedded) {
+    document.querySelector('nav.pages').addEventListener('click', event => {
+      if (!event.target.closest('a[aria-current="page"]') || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+      event.preventDefault()
+      menu.open = false
+      resetPage()
+    })
+  }
   if (embedded) {
     document.querySelector('body > header').hidden = true
     window.addEventListener('message', event => {
-      if (event.source !== parent || event.data?.type !== 'section') return
+      if (event.source !== parent) return
+      if (event.data?.type === 'reset-page') return resetPage()
+      if (event.data?.type !== 'section') return
       document.getElementById(event.data.anchor)?.scrollIntoView()
     })
     document.addEventListener('pointerdown', () => parent.postMessage({type:'close-menu'}, '*'))

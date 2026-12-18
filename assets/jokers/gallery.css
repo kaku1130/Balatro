@@ -55,22 +55,23 @@ section{padding:14px 0}
  .joker .code{font-size:14px}
 }
 main .joker .card-heading h1{margin:0;font-size:clamp(20px,2vw,28px);line-height:1.35;letter-spacing:normal;text-wrap:balance}
-main .joker h3.effect{font-size:clamp(16px,1.3vw,19px);font-weight:600}
+main .joker h3.effect,main .joker .wiki-copy{font-size:clamp(16px,1.3vw,19px);font-weight:600}
 @media(max-width:520px){
   main .joker .card-heading h1{font-size:clamp(16px,4.5vw,20px)}
-  main .joker h3.effect{font-size:15px}
+  main .joker h3.effect,main .joker .wiki-copy{font-size:15px}
 }
 
 .joker-contents{margin:16px auto 0;border-top:1px solid #2a3646;padding-top:10px}
 .joker-contents summary{display:flex;align-items:center;justify-content:center;gap:9px;list-style:none;cursor:pointer;min-height:36px;font-size:15px;font-weight:600;color:#bbd2ec;border-radius:7px}
+.joker-contents summary h2{margin:0;font-size:clamp(18px,1.6vw,23px);line-height:1.4}
 .joker-contents summary::-webkit-details-marker{display:none}
 .joker-contents summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
 .joker-contents[open] summary::after{transform:translateY(2px) rotate(225deg)}
 .joker-contents summary:is(:hover,:focus-visible){background:#1c2b3e;color:#fff}
 .wiki-copy{max-width:74ch;margin:12px auto 0;text-align:left;line-height:1.7;overflow-wrap:anywhere;padding:0 8px 8px;color:#d3dce7}
 .wiki-copy :is(h2,h3,h4){margin:20px 0 8px;line-height:1.4}
-.wiki-copy h2{font-size:20px;color:#f3d48b}
-.wiki-copy h3{font-size:17px;color:#aecff2}
+.wiki-copy h2{font-size:1.15em;color:#f3d48b}
+.wiki-copy h3{font-size:1em;color:#aecff2}
 .wiki-copy p{margin:8px 0}
 .wiki-copy ul,.wiki-copy ol{padding-left:1.35em;margin:6px 0}
 .wiki-copy li{margin:6px 0}

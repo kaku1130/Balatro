@@ -5,7 +5,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Familiar",
     "id": "Familiar",
     "image": "assets/shared/images/spectral-familiar-877b157e.webp",
-    "effect": "Destroy <span class=\"hl-orange\"><b>1</b></span> random card in your hand, but add <span class=\"hl-orange\"><b>3</b></span> random <span class=\"hl-orange\"><b>Enhanced</b></span> <span class=\"hl-orange\"><b>face cards</b></span> instead."
+    "effect": "Destroy <span class=\"hl-orange\"><b>1</b></span> random card in your hand, but add <span class=\"hl-orange\"><b>3</b></span> random <span class=\"hl-orange\"><b>Enhanced</b></span> <span class=\"hl-orange\"><b>face cards</b></span> instead.",
+    "number": 1
   },
   {
     "name": "Grim",
@@ -13,7 +14,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Grim",
     "id": "Grim",
     "image": "assets/shared/images/spectral-grim-a25618e5.webp",
-    "effect": "Destroy <span class=\"hl-orange\"><b>1</b></span> random card in your hand, but add <span class=\"hl-orange\"><b>2</b></span> random <span class=\"hl-orange\"><b>Enhanced</b></span> <span class=\"hl-orange\"><b>Aces</b></span> instead."
+    "effect": "Destroy <span class=\"hl-orange\"><b>1</b></span> random card in your hand, but add <span class=\"hl-orange\"><b>2</b></span> random <span class=\"hl-orange\"><b>Enhanced</b></span> <span class=\"hl-orange\"><b>Aces</b></span> instead.",
+    "number": 2
   },
   {
     "name": "Incantation",
@@ -21,7 +23,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Incantation",
     "id": "Incantation",
     "image": "assets/shared/images/spectral-incantation-e4fafc84.webp",
-    "effect": "Destroy <span class=\"hl-orange\"><b>1</b></span> random card in your hand, but add <span class=\"hl-orange\"><b>4</b></span> random <span class=\"hl-orange\"><b>Enhanced</b></span> <span class=\"hl-orange\"><b>numbered cards</b></span> instead."
+    "effect": "Destroy <span class=\"hl-orange\"><b>1</b></span> random card in your hand, but add <span class=\"hl-orange\"><b>4</b></span> random <span class=\"hl-orange\"><b>Enhanced</b></span> <span class=\"hl-orange\"><b>numbered cards</b></span> instead.",
+    "number": 3
   },
   {
     "name": "Talisman",
@@ -29,7 +32,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Talisman",
     "id": "Talisman",
     "image": "assets/spectral/images/spectral-talisman-4b3fb8a5.webp",
-    "effect": "Add a <span class=\"hl-orange\"><b>Gold Seal</b></span> to <span class=\"hl-orange\"><b>1</b></span> selected card."
+    "effect": "Add a <span class=\"hl-orange\"><b>Gold Seal</b></span> to <span class=\"hl-orange\"><b>1</b></span> selected card.",
+    "number": 4
   },
   {
     "name": "Aura",
@@ -37,7 +41,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Aura",
     "id": "Aura",
     "image": "assets/spectral/images/spectral-aura-823d5de7.webp",
-    "effect": "Add <span class=\"ink-edition\">Foil</span>, <span class=\"ink-edition\">Holographic</span>, or <span class=\"ink-edition\">Polychrome</span> edition (determined at random) to <span class=\"hl-orange\"><b>1</b></span> selected card in hand."
+    "effect": "Add <span class=\"ink-edition\">Foil</span>, <span class=\"ink-edition\">Holographic</span>, or <span class=\"ink-edition\">Polychrome</span> edition (determined at random) to <span class=\"hl-orange\"><b>1</b></span> selected card in hand.",
+    "number": 5
   },
   {
     "name": "Wraith",
@@ -45,7 +50,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Wraith",
     "id": "Wraith",
     "image": "assets/shared/images/spectral-wraith-4776d699.webp",
-    "effect": "Creates a random <span class=\"hl-red\"><b>Rare</b></span> <span class=\"hl-orange\"><b>Joker</b></span> (must have room), but sets money to <b><span class=\"hl-yellow\">$0</span></b>."
+    "effect": "Creates a random <span class=\"hl-red\"><b>Rare</b></span> <span class=\"hl-orange\"><b>Joker</b></span> (must have room), but sets money to <b><span class=\"hl-yellow\">$0</span></b>.",
+    "number": 6
   },
   {
     "name": "Sigil",
@@ -53,7 +59,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Sigil",
     "id": "Sigil",
     "image": "assets/spectral/images/spectral-sigil-a56d1e5d.webp",
-    "effect": "Converts all cards in hand to a single random suit."
+    "effect": "Converts all cards in hand to a single random suit.",
+    "number": 7
   },
   {
     "name": "Ouija",
@@ -61,7 +68,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Ouija",
     "id": "Ouija",
     "image": "assets/spectral/images/spectral-ouija-c9691675.webp",
-    "effect": "Converts all cards in hand to a single random rank, but <span class=\"hl-red\"><b>-1</b></span> Hand Size."
+    "effect": "Converts all cards in hand to a single random rank, but <span class=\"hl-red\"><b>-1</b></span> Hand Size.",
+    "number": 8
   },
   {
     "name": "Ectoplasm",
@@ -69,7 +77,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Ectoplasm",
     "id": "Ectoplasm",
     "image": "assets/spectral/images/spectral-ectoplasm-4c1872e4.webp",
-    "effect": "Add <span class=\"ink-edition\">Negative</span> to a random <span class=\"hl-orange\"><b>Joker</b></span>, but <span class=\"hl-red\"><b>-1</b></span> Hand Size, plus another <span class=\"hl-red\"><b>-1</b></span> hand size for each time Ectoplasm has been used this run, e.g. using Ectoplasm 3 times in the same run decreases hand size by a total of 6 (1+2+3)"
+    "effect": "Add <span class=\"ink-edition\">Negative</span> to a random <span class=\"hl-orange\"><b>Joker</b></span>, but <span class=\"hl-red\"><b>-1</b></span> Hand Size, plus another <span class=\"hl-red\"><b>-1</b></span> hand size for each time Ectoplasm has been used this run, e.g. using Ectoplasm 3 times in the same run decreases hand size by a total of 6 (1+2+3)",
+    "number": 9
   },
   {
     "name": "Immolate",
@@ -77,7 +86,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Immolate",
     "id": "Immolate",
     "image": "assets/spectral/images/spectral-immolate-22adaf5f.webp",
-    "effect": "Destroys <span class=\"hl-orange\"><b>5</b></span> random cards in hand, but gain <b><span class=\"hl-yellow\">$20</span></b>."
+    "effect": "Destroys <span class=\"hl-orange\"><b>5</b></span> random cards in hand, but gain <b><span class=\"hl-yellow\">$20</span></b>.",
+    "number": 10
   },
   {
     "name": "Ankh",
@@ -85,7 +95,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Ankh",
     "id": "Ankh",
     "image": "assets/spectral/images/spectral-ankh-96e18dc2.webp",
-    "effect": "Creates a copy of 1 of your Jokers at random, then destroys the others, leaving you with two identical Jokers. (Editions are also copied, except Negative)"
+    "effect": "Creates a copy of 1 of your Jokers at random, then destroys the others, leaving you with two identical Jokers. (Editions are also copied, except Negative)",
+    "number": 11
   },
   {
     "name": "Deja Vu",
@@ -93,7 +104,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Deja_Vu",
     "id": "Deja&#95;Vu",
     "image": "assets/spectral/images/spectral-deja-vu-b6d1bdcd.webp",
-    "effect": "Adds a <span class=\"hl-red\"><b>Red Seal</b></span> to <span class=\"hl-orange\"><b>1</b></span> selected card."
+    "effect": "Adds a <span class=\"hl-red\"><b>Red Seal</b></span> to <span class=\"hl-orange\"><b>1</b></span> selected card.",
+    "number": 12
   },
   {
     "name": "Hex",
@@ -101,7 +113,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Hex",
     "id": "Hex",
     "image": "assets/shared/images/spectral-hex-397edfa5.webp",
-    "effect": "Adds <span class=\"ink-edition\">Polychrome</span> to a random <span class=\"hl-orange\"><b>Joker</b></span>, and destroys the rest."
+    "effect": "Adds <span class=\"ink-edition\">Polychrome</span> to a random <span class=\"hl-orange\"><b>Joker</b></span>, and destroys the rest.",
+    "number": 13
   },
   {
     "name": "Trance",
@@ -109,7 +122,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Trance",
     "id": "Trance",
     "image": "assets/spectral/images/spectral-trance-c3a097df.webp",
-    "effect": "Adds a <span class=\"hl-blue\"><b>Blue Seal</b></span> to 1 selected card."
+    "effect": "Adds a <span class=\"hl-blue\"><b>Blue Seal</b></span> to 1 selected card.",
+    "number": 14
   },
   {
     "name": "Medium",
@@ -117,7 +131,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Medium",
     "id": "Medium",
     "image": "assets/spectral/images/spectral-medium-f8c33d0d.webp",
-    "effect": "Adds a <span class=\"hl-purple\"><b>Purple Seal</b></span> to 1 selected card."
+    "effect": "Adds a <span class=\"hl-purple\"><b>Purple Seal</b></span> to 1 selected card.",
+    "number": 15
   },
   {
     "name": "Cryptid",
@@ -125,7 +140,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Cryptid",
     "id": "Cryptid",
     "image": "assets/shared/images/spectral-cryptid-b14b2780.webp",
-    "effect": "Creates 2 exact copies (including Enhancements, Editions and Seals) of a selected card in your hand."
+    "effect": "Creates 2 exact copies (including Enhancements, Editions and Seals) of a selected card in your hand.",
+    "number": 16
   },
   {
     "name": "The Soul",
@@ -133,7 +149,8 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#The_Soul",
     "id": "The&#95;Soul",
     "image": "assets/shared/images/spectral-the-soul-53436e65.webp",
-    "effect": "Creates a <span class=\"hl-purple\"><b>Legendary</b></span> Joker.<br />\n<p><b>(Must have room)</b>\n</p><p><br />\n<i>Artwork: This card is animated, with the gem beating like a heart, or perhaps something inside is trying to break out...</i> \n</p>"
+    "effect": "Creates a <span class=\"hl-purple\"><b>Legendary</b></span> Joker.<br />\n<p><b>(Must have room)</b>\n</p><p><br />\n<i>Artwork: This card is animated, with the gem beating like a heart, or perhaps something inside is trying to break out...</i> \n</p>",
+    "number": 17
   },
   {
     "name": "Black Hole",
@@ -141,6 +158,7 @@
     "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Black_Hole",
     "id": "Black&#95;Hole",
     "image": "assets/shared/images/spectral-black-hole-2bf3e4f5.webp",
-    "effect": "Upgrades every <span class=\"ink-hand\">poker hand</span> (including secret hands not yet discovered) by one level."
+    "effect": "Upgrades every <span class=\"ink-hand\">poker hand</span> (including secret hands not yet discovered) by one level.",
+    "number": 18
   }
 ]

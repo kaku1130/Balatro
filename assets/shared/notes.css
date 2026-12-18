@@ -1,0 +1,28 @@
+main {
+  --heading-size:clamp(18px,1.6vw,23px);
+  --body-size:clamp(16px,1.3vw,19px);
+}
+main h2,main .joker-contents h2 {
+  font-size:var(--heading-size);
+  font-weight:700;
+  line-height:1.4;
+}
+main h3,main table,main .joker-contents h3,main .joker-contents table {
+  font-size:var(--body-size);
+  font-weight:600;
+  line-height:1.7;
+}
+main .mw-parser-output h3,main .wiki-copy h3 {
+  color:inherit;
+  margin:10px 0;
+}
+main li>h3,main section h3,main .wiki-copy li>h3,main table h3,main .info h3 {margin:0}
+main .note-text{margin:10px 0}
+
+
+main .info h2{margin:0 0 5px;color:#edc47d}
+main .wiki-copy h2{margin:20px 0 8px}
+main .wiki-copy h3:first-child{margin-top:0}
+@media(max-width:520px){
+  main{--body-size:15px}
+}

@@ -10,7 +10,8 @@
       "assets/shared/mobile.css",
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
-      "assets/shared/menu.css"
+      "assets/shared/menu.css",
+      "assets/shared/notes.css"
     ],
     "scripts": [
       "assets/shared/menu.js"
@@ -28,7 +29,8 @@
       "assets/shared/mobile.css",
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
-      "assets/shared/menu.css"
+      "assets/shared/menu.css",
+      "assets/shared/notes.css"
     ],
     "scripts": [
       "assets/shared/menu.js"
@@ -45,7 +47,9 @@
       "assets/shared/mobile.css",
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
-      "assets/shared/menu.css"
+      "assets/shared/menu.css",
+      "assets/shared/notes.css",
+      "assets/card-modifiers/examples.css"
     ],
     "scripts": [
       "assets/shared/menu.js"
@@ -62,7 +66,8 @@
       "assets/shared/mobile.css",
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
-      "assets/shared/menu.css"
+      "assets/shared/menu.css",
+      "assets/shared/notes.css"
     ],
     "scripts": [
       "assets/shared/menu.js"
@@ -81,7 +86,8 @@
       "assets/shared/layout.css",
       "assets/shared/menu.css",
       "assets/jokers/filters.css",
-      "assets/shared/card-layout.css"
+      "assets/shared/card-layout.css",
+      "assets/shared/notes.css"
     ],
     "scripts": [
       "assets/shared/menu.js",
@@ -103,7 +109,8 @@
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
       "assets/shared/menu.css",
-      "assets/shared/card-layout.css"
+      "assets/shared/card-layout.css",
+      "assets/shared/notes.css"
     ],
     "scripts": [
       "assets/shared/menu.js",
@@ -121,7 +128,8 @@
       "assets/shared/mobile.css",
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
-      "assets/shared/menu.css"
+      "assets/shared/menu.css",
+      "assets/shared/notes.css"
     ],
     "scripts": [
       "assets/shared/menu.js"
@@ -142,7 +150,8 @@
       "assets/shared/layout.css",
       "assets/shared/menu.css",
       "assets/shared/card-layout.css",
-      "assets/spectral/spectral.css"
+      "assets/spectral/spectral.css",
+      "assets/shared/notes.css"
     ],
     "scripts": [
       "assets/shared/menu.js",
@@ -160,7 +169,8 @@
       "assets/shared/mobile.css",
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
-      "assets/shared/menu.css"
+      "assets/shared/menu.css",
+      "assets/shared/notes.css"
     ],
     "scripts": [
       "assets/shared/menu.js"
@@ -177,7 +187,8 @@
       "assets/shared/mobile.css",
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
-      "assets/shared/menu.css"
+      "assets/shared/menu.css",
+      "assets/shared/notes.css"
     ],
     "scripts": [
       "assets/shared/menu.js"
@@ -198,7 +209,8 @@
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
       "assets/shared/menu.css",
-      "assets/shared/card-layout.css"
+      "assets/shared/card-layout.css",
+      "assets/shared/notes.css"
     ],
     "scripts": [
       "assets/shared/menu.js",
@@ -216,7 +228,8 @@
       "assets/shared/mobile.css",
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
-      "assets/shared/menu.css"
+      "assets/shared/menu.css",
+      "assets/shared/notes.css"
     ],
     "scripts": [
       "assets/shared/menu.js"
@@ -237,7 +250,8 @@
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
       "assets/shared/menu.css",
-      "assets/shared/card-layout.css"
+      "assets/shared/card-layout.css",
+      "assets/shared/notes.css"
     ],
     "scripts": [
       "assets/shared/menu.js",

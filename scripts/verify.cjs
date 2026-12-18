@@ -10,6 +10,12 @@ for (const [, file] of index.matchAll(/(?:href|src)="(assets\/[^"]+)"/g)) {
   assert(fs.existsSync(path.join(root, file)), file)
   if (file.endsWith('.js')) new Function(read(file))
 }
+for (const file of ['index.html', ...files]) {
+  const html = read(file)
+  for (const rel of ['icon', 'apple-touch-icon']) {
+    assert(html.includes('<link rel="' + rel + '"') && html.includes('href="assets/shared/images/favicon.png"'), file)
+  }
+}
 const images = new Set()
 for (const page of pages) {
   const html = read(page.file)
@@ -35,6 +41,9 @@ for (const page of pages) {
     const cards = entries.flatMap(entry => entry.items || [entry])
     assert.equal(html.match(/<article\b/g).length, entries.length, page.file)
     assert.equal(html.match(/class="card-image"/g).length, cards.length, page.file)
+    assert.equal(html.match(/<h1 class="(?:rarity [a-z]+|card-title)">/g).length, cards.length)
+    assert.equal(html.match(/<h3 class="effect" lang="en">/g).length, cards.length)
+    assert(!html.includes('class="card-wiki"'))
     for (const card of cards) {
       assert(card.nameZh && html.includes('<span lang="zh-Hant">' + card.nameZh + '</span>'))
       assert(html.includes('src="' + card.image + '"'))

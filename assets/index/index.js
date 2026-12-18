@@ -3,6 +3,7 @@ const menu = document.querySelector('header .core')
 const links = new Map([...document.querySelectorAll('nav.pages a')].map(link => [link.hash.slice(1), link]))
 const frames = new Map()
 let active
+let resetOnShow
 
 function showPage() {
   const [page, anchor] = location.hash.slice(1).split('/')
@@ -23,6 +24,10 @@ function showPage() {
   }
   active = frames.get(key)
   active.hidden = false
+  if (resetOnShow === key && !anchor) {
+    active.contentWindow.postMessage({type:'reset-page'}, '*')
+  }
+  resetOnShow = undefined
   if (anchor) {
     const frame = active
     const jump = () => frame.contentWindow.postMessage({type:'section', anchor}, '*')
@@ -41,7 +46,15 @@ window.addEventListener('message', event => {
     else location.hash = dest
   }
 })
-menu.addEventListener('click', event => {
-  if (event.target.closest('a')) menu.open = false
+document.querySelector('nav.pages').addEventListener('click', event => {
+  const link = event.target.closest('a')
+  if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+  menu.open = false
+  const key = link.hash.slice(1)
+  if (link.hash === location.hash) {
+    active.contentWindow.postMessage({type:'reset-page'}, '*')
+  } else {
+    resetOnShow = key
+  }
 })
 showPage()
