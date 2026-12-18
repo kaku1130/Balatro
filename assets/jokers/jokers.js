@@ -32,12 +32,9 @@ function filter(){
  hide()
  const active=groups.map(([g,i])=>[Array.from(g.querySelectorAll('[aria-pressed=true]'),b=>b.textContent),i])
  const term=search.value.trim().toLowerCase()
- let count=0
  for(const r of rows){
   r.hidden=active.some(([values,i])=>values.length&&!values.includes(r.dataset[i]))||!searchIndex.get(r).includes(term)
-  if(!r.hidden)count++
  }
- q('output').textContent=count+' / '+rows.length
  q('.page-scroll').scrollTop=0
 }
 for(const b of buttons){

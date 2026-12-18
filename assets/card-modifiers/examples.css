@@ -17,3 +17,26 @@
   margin:0 auto 6px;
 }
 .modifier-examples figcaption {font-weight:600;line-height:1.4}
+
+/* Card examples and names take their natural width. Effects share the rest. */
+main table {
+  table-layout:auto;
+  overflow-wrap:normal;
+  word-break:normal;
+  hyphens:none;
+}
+main table :is(th,td){padding:10px 8px;line-height:1.5}
+main table th{text-align:center;text-wrap:balance}
+main table.sortable :is(th,td):nth-child(-n+2){
+  width:1%;
+  white-space:nowrap;
+  text-align:center;
+}
+main table.sortable td:first-child img{width:clamp(96px,8vw,138px);height:auto}
+main table.sortable:has(th:nth-child(5)) td:nth-child(n+3){min-width:155px;width:24%}
+main table.sortable:has(th:nth-child(5)) td:last-child{min-width:168px}
+main table:not(.sortable) :is(th,td){
+  white-space:nowrap;
+  text-align:center;
+  font-variant-numeric:tabular-nums;
+}

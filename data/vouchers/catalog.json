@@ -18,7 +18,7 @@
         "effect": "<span class=\"hl-orange\"><b>+1</b></span> card slot available in shop (to 4 slots)"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Spend a total of $2500 at the shop</div><div class=\"info\"><strong>Notes</strong> Also immediately restocks any empty card slots in the Shop when purchased</div>"
+    "details": "<div class=\"info\"><strong>Notes</strong> Also immediately restocks any empty card slots in the Shop when purchased</div>"
   },
   {
     "items": [
@@ -39,7 +39,7 @@
         "effect": "All cards and packs in shop are <span class=\"hl-orange\"><b>50%</b></span> off"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Redeem at least 10 Voucher cards in one run</div><div class=\"info\"><strong>Notes</strong> Also reduces the sell value of your present jokers<br /><br />Prices are rounded half down</div>"
+    "details": "<div class=\"info\"><strong>Notes</strong> Also reduces the sell value of your present jokers<br /><br />Prices are rounded half down</div>"
   },
   {
     "items": [
@@ -60,7 +60,7 @@
         "effect": "Foil, Holographic, and Polychrome cards appear <span class=\"hl-orange\"><b>4x</b></span> more often"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Have at least 5 Joker cards with Foil, Holographic, or Polychrome (or Negative) effect</div><div class=\"info\"><strong>Notes</strong> Polychrome on Jokers actually appears 3x more often for Hone and 7x more often for Glow Up</div>"
+    "details": "<div class=\"info\"><strong>Notes</strong> Polychrome on Jokers actually appears 3x more often for Hone and 7x more often for Glow Up</div>"
   },
   {
     "items": [
@@ -81,7 +81,7 @@
         "effect": "Rerolls cost an additional <span class=\"hl-yellow\"><b>$2</b></span> less"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Reroll the shop a total of 100 times</div>"
+    "details": ""
   },
   {
     "items": [
@@ -102,7 +102,7 @@
         "effect": "<span class=\"hl-sblue\"><b>Spectral</b></span> cards may appear in any of the <span class=\"hl-orange\"><b>Arcana Packs</b></span>"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Use a total of 25 Tarot cards from booster packs</div><div class=\"info\"><strong>Notes</strong> Omen Globe has a 20% individual chance to replace the Tarot card with a Spectral card for every card in the Arcana Pack</div>"
+    "details": "<div class=\"info\"><strong>Notes</strong> Omen Globe has a 20% individual chance to replace the Tarot card with a Spectral card for every card in the Arcana Pack</div>"
   },
   {
     "items": [
@@ -123,7 +123,7 @@
         "effect": "<span class=\"hl-cyan\"><b>Planet</b></span> cards in your <span class=\"hl-orange\"><b>consumable</b></span> area give <b><span class=\"hl-xmult\">X1.5</span>&#160;Mult</b> for their specified <span class=\"hl-orange\"><b>poker hand</b></span>"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Use a total of 25 Planet cards from booster packs</div><div class=\"info\"><strong>Notes</strong> Telescope picks the higher tier hand in case of multiple most played hands</div>"
+    "details": "<div class=\"info\"><strong>Notes</strong> Telescope picks the higher tier hand in case of multiple most played hands</div>"
   },
   {
     "items": [
@@ -144,7 +144,7 @@
         "effect": "Permanently gain an additional <span class=\"hl-blue\"><b>+1</b></span> hand per round"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Play a total of 2500 cards</div>"
+    "details": ""
   },
   {
     "items": [
@@ -165,7 +165,7 @@
         "effect": "Permanently gain an additional <span class=\"hl-red\"><b>+1</b></span> discard each round"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Discard a total of 2500 cards</div>"
+    "details": ""
   },
   {
     "items": [
@@ -186,7 +186,7 @@
         "effect": "<span class=\"hl-purple\"><b>Tarot</b></span> cards appear <span class=\"hl-orange\"><b>4X</b></span> more frequently in the shop"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Buy a total of 50 Tarot cards from the shop</div><div class=\"info\"><strong>Notes</strong> For details, see The Shop#Vouchers</div>"
+    "details": "<div class=\"info\"><strong>Notes</strong> For details, see The Shop#Vouchers</div>"
   },
   {
     "items": [
@@ -207,7 +207,7 @@
         "effect": "<span class=\"hl-cyan\"><b>Planet</b></span> cards appear <span class=\"hl-orange\"><b>4X</b></span> more frequently in the shop"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Buy a total of 50 Planet cards from the shop</div><div class=\"info\"><strong>Notes</strong> For details, see The Shop#Vouchers</div>"
+    "details": "<div class=\"info\"><strong>Notes</strong> For details, see The Shop#Vouchers</div>"
   },
   {
     "items": [
@@ -228,7 +228,7 @@
         "effect": "Raise the cap on interest earned in each round to <span class=\"hl-yellow\"><b>$20</b></span>"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Max out the interest per round earnings for ten consecutive rounds</div><div class=\"info\"><strong>Notes</strong> Does nothing when playing the Green Deck.</div>"
+    "details": "<div class=\"info\"><strong>Notes</strong> Does nothing when playing the Green Deck.</div>"
   },
   {
     "items": [
@@ -249,7 +249,7 @@
         "effect": "<span class=\"hl-sblue\"><b>+1</b></span> Joker slot"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Redeem Blank 10 total times</div><div class=\"info\"><strong>Notes</strong> The Antimatter Voucher is always displayed in game as if it was a negative edition and applies the same effect as negative Jokers</div>"
+    "details": "<div class=\"info\"><strong>Notes</strong> The Antimatter Voucher is always displayed in game as if it was a negative edition and applies the same effect as negative Jokers</div>"
   },
   {
     "items": [
@@ -270,7 +270,7 @@
         "effect": "<span class=\"hl-orange\"><b>Playing cards</b></span> in shop may have an <span class=\"hl-sblue\"><b>Enhancement</b></span>, <span class=\"hl-sblue\"><b>Edition</b></span>, and/or a <span class=\"hl-orange\"><b>Seal</b></span>"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Buy a total of 20 Playing cards from the shop</div><div class=\"info\"><strong>Notes</strong> Illusion is currently (v1.0.1o-FULL) bugged, and cards in the shop cannot have seals, only enhancements and/or editions, and is unaffected by Hone/Glow Up.</div>"
+    "details": "<div class=\"info\"><strong>Notes</strong> Illusion is currently (v1.0.1o-FULL) bugged, and cards in the shop cannot have seals, only enhancements and/or editions, and is unaffected by Hone/Glow Up.</div>"
   },
   {
     "items": [
@@ -291,7 +291,7 @@
         "effect": "<span class=\"hl-orange\"><b>-1</b></span> Ante, <br /> <span class=\"hl-red\"><b>-1</b></span> discard each round"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Reach Ante level 12</div>"
+    "details": ""
   },
   {
     "items": [
@@ -312,7 +312,7 @@
         "effect": "Reroll Boss Blind <span class=\"hl-orange\"><b>unlimited</b></span> times, <span class=\"hl-yellow\"><b>$10</b></span> per roll"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Discover 25 Blinds</div>"
+    "details": ""
   },
   {
     "items": [
@@ -333,6 +333,6 @@
         "effect": "<span class=\"hl-orange\"><b>+1</b></span> Hand Size again"
       }
     ],
-    "details": "<div class=\"info\"><strong>Unlock condition</strong> Reduce your hand size down to 5 cards</div>"
+    "details": ""
   }
 ]

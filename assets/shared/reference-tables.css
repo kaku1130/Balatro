@@ -1,0 +1,24 @@
+:is(#blind-list,#tag-list) {
+  table-layout:auto;
+  overflow-wrap:normal;
+  word-break:normal;
+}
+:is(#blind-list,#tag-list) :is(th,td) {
+  padding:10px 8px;
+  line-height:1.5;
+}
+:is(#blind-list,#tag-list) th,
+#blind-list td:not(:nth-child(3)),
+#tag-list td:is(:first-child,:nth-child(2),:last-child) {
+  white-space:nowrap;
+  text-align:center;
+}
+#blind-list :is(th,td):not(:nth-child(3)),
+#tag-list :is(th,td):is(:first-child,:nth-child(2),:last-child) {
+  width:1%;
+  font-variant-numeric:tabular-nums;
+}
+#blind-list td:nth-child(3) {min-width:210px}
+#tag-list td:nth-child(3) {min-width:190px;width:28%}
+#tag-list tr>td:nth-child(4):not(:last-child) {min-width:235px}
+#tag-list td h3 {margin:0;line-height:1.5}

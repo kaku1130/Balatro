@@ -1,0 +1,16 @@
+:is(#regular-hands,#secret-hands) {
+  min-width:680px;
+  table-layout:fixed;
+  overflow-wrap:normal;
+  word-break:normal;
+  hyphens:none;
+}
+:is(#regular-hands,#secret-hands) :is(th,td){padding:12px 8px;line-height:1.5}
+:is(#regular-hands,#secret-hands) th:nth-child(1){width:18%}
+:is(#regular-hands,#secret-hands) th:nth-child(2){width:18%}
+:is(#regular-hands,#secret-hands) th:nth-child(3){width:32%}
+:is(#regular-hands,#secret-hands) th:nth-child(4){width:32%}
+:is(#regular-hands,#secret-hands) th,:is(#regular-hands,#secret-hands) td:nth-child(-n+2){text-align:center;text-wrap:balance}
+:is(#regular-hands,#secret-hands) .hand-example{display:flex;align-items:center;justify-content:center;gap:3px}
+:is(#regular-hands,#secret-hands) .hand-example span{min-width:0;flex:0 1 auto}
+:is(#regular-hands,#secret-hands) .hand-example img{display:block;max-width:100%;height:auto}

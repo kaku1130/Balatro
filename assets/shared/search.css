@@ -10,7 +10,5 @@
 #clear span{font-size:24px}
 }
 .bar{display:block}
-.searchrow{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px;margin-top:12px}
-.searchrow .stats{font:400 13px/1.4 system-ui;color:#a4b4c6;white-space:nowrap;text-align:right}
-.searchrow output{font:inherit;color:inherit;margin:0;font-variant-numeric:tabular-nums}
+.searchrow{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:14px;margin-top:12px}
 .searchrow #clear:focus-visible{outline:2px solid #37a8ec}

@@ -11,7 +11,8 @@
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
       "assets/shared/menu.css",
-      "assets/shared/notes.css"
+      "assets/shared/notes.css",
+      "assets/shared/reference-tables.css"
     ],
     "scripts": [
       "assets/shared/menu.js"
@@ -67,7 +68,8 @@
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
       "assets/shared/menu.css",
-      "assets/shared/notes.css"
+      "assets/shared/notes.css",
+      "assets/decks/challenges.css"
     ],
     "scripts": [
       "assets/shared/menu.js"
@@ -129,7 +131,8 @@
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
       "assets/shared/menu.css",
-      "assets/shared/notes.css"
+      "assets/shared/notes.css",
+      "assets/poker-hands/regular.css"
     ],
     "scripts": [
       "assets/shared/menu.js"
@@ -170,7 +173,8 @@
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
       "assets/shared/menu.css",
-      "assets/shared/notes.css"
+      "assets/shared/notes.css",
+      "assets/stakes/stakes.css"
     ],
     "scripts": [
       "assets/shared/menu.js"
@@ -188,7 +192,8 @@
       "assets/shared/scroll.css",
       "assets/shared/layout.css",
       "assets/shared/menu.css",
-      "assets/shared/notes.css"
+      "assets/shared/notes.css",
+      "assets/shared/reference-tables.css"
     ],
     "scripts": [
       "assets/shared/menu.js"
