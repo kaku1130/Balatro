@@ -1,0 +1,16 @@
+.searchrow .lookup{position:relative}
+.searchrow .lookup{min-width:0;container-type:inline-size}
+.searchrow .lookup input{appearance:none;display:block;width:100%;min-width:0;height:38px;padding:0 10px 0 50px;font:400 16px/36px Arial,"Microsoft JhengHei",sans-serif;color:#e3e8ee;background:#0d131a;border:1px solid #293340;border-radius:7px;outline:none}
+.searchrow .lookup input::placeholder{color:#86909b;opacity:1;font-size:15px}
+.searchrow .lookup input:focus{border-color:#37a8ec;box-shadow:0 0 0 1px #37a8ec}
+.searchrow #clear{position:absolute;left:4px;top:50%;transform:translateY(-50%);width:36px;height:36px;display:flex;align-items:center;justify-content:center;padding:4px;border:0;border-radius:5px;background:transparent;color:#aab6c4}
+#clear span{font:28px/1 "Segoe UI Symbol",sans-serif;pointer-events:none}
+.searchrow #clear:hover{color:#37a8ec;background:#163047}
+@container (max-width:175px){.searchrow .lookup input{font-size:16px;padding-left:42px;padding-right:4px}
+#clear span{font-size:24px}
+}
+.bar{display:block}
+.searchrow{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px;margin-top:12px}
+.searchrow .stats{font:400 13px/1.4 system-ui;color:#a4b4c6;white-space:nowrap;text-align:right}
+.searchrow output{font:inherit;color:inherit;margin:0;font-variant-numeric:tabular-nums}
+.searchrow #clear:focus-visible{outline:2px solid #37a8ec}

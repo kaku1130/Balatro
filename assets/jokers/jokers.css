@@ -1,0 +1,43 @@
+*{box-sizing:border-box}
+body{margin:auto;max-width:1500px;padding:20px 3vw;background:#101c20;color:#ecf3ef;font:15px/1.5 system-ui,sans-serif}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;margin:8px 0 20px}
+h1{margin:0;font-size:32px}
+small,a,output{color:#8ee3c4}
+small{letter-spacing:3px;font-weight:bold}
+input,select,button{background:#203439;color:inherit;border:1px solid #456166;border-radius:8px;padding:10px;font:inherit}
+input{width:210px}
+img{vertical-align:middle;margin-bottom:4px}
+.hl-red,.hl-mult,.rare{color:#ff887e}
+.hl-yellow,.hl-orange{color:#ffd072}
+.hl-chips,.hl-blue,.hl-sblue,.uncommon{color:#79bdff}
+.hl-green,.common,.hl-cyan{color:#74e0b0}
+.hl-purple,.legendary{color:#dda2ff}
+.hl-xmult{background:#bd383d;padding:1px 4px;border-radius:4px}
+.rarity{font-weight:bold;font-size:13px}
+.code{background:none;border:none;padding:8px;font:inherit;cursor:help;min-width:50px}
+.code:hover{text-decoration:underline}
+.code:focus-visible{outline:2px solid #85ebc4}
+.code .hl-yellow {
+  color: #f5b244;
+}
+.code .hl-green {
+  color: #35bd86;
+}
+.code .hl-red {
+  color: #ff4c40;
+}
+.code .hl-purple {
+  color: #7b559c;
+}
+.code .hl-blue {
+  color: #009dff;
+}
+.code .hl-xmult {
+  color: #fff;
+  background-color: #ff4c40;
+  border-radius: 0.4em;
+  padding: 0 0.4ch;
+}
+#tip{position:fixed;z-index:3;background:#fff3cd;color:#182427;padding:9px 14px;border-radius:7px;pointer-events:none;font-weight:bold;box-shadow:0 5px 20px #0006;max-width:95vw}
+footer{font-size:13px;color:#a4babc;margin-top:14px}

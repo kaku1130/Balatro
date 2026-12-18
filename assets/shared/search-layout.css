@@ -1,0 +1,6 @@
+.searchrow .lookup #clear{width:32px;height:32px;left:5px;padding:0;border-radius:5px;overflow:hidden}
+.searchrow .lookup #clear:focus-visible{outline:2px solid #37a8ec;outline-offset:-2px}
+.lookup #clear span{font-size:24px;line-height:1}
+.bar{padding-bottom:0}
+main .searchrow{position:sticky;top:0;z-index:1;background:#090d12;margin:0;padding:14px 0}
+.page-scroll{scroll-padding-top:76px}

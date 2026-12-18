@@ -1,0 +1,37 @@
+const assert = require('node:assert/strict')
+const fs = require('node:fs')
+const path = require('node:path')
+const { pages, read, render, root } = require('./build.cjs')
+const files = new Set(pages.map(page => page.file))
+const images = new Set()
+for (const page of pages) {
+  const html = read(page.file)
+  assert.equal(html === render(page), true, page.file + ' is stale. Run node scripts/build.cjs')
+  assert(!html.includes('{{') && !html.includes('data:image'), page.file)
+  const nav = html.match(/<nav class="pages">.*?<\/nav>/s)[0]
+  assert.deepEqual(new Set([...nav.matchAll(/href="([^"]+)"/g)].map(m => m[1])), files)
+  assert(nav.includes('href="' + page.file + '" aria-current="page"'))
+  for (const [, url] of html.matchAll(/(?:src|href)="([^"]+)"/g)) {
+    if (/^(https?:|#)/.test(url)) continue
+    const local = url.split('#')[0]
+    assert(fs.existsSync(path.join(root, local)), page.file + ' missing ' + local)
+    if (local.includes('/images/')) images.add(local)
+  }
+  for (const script of page.scripts) new Function(read(script))
+  if (html.includes('id="cards"') || page.slug === 'jokers') {
+    const entries = JSON.parse(read('data/' + page.slug + '/catalog.json'))
+    if (page.slug === 'jokers') {
+      const notes = JSON.parse(read('data/jokers/contents.json'))
+      assert.equal(html.match(/<details class="joker-contents">/g).length, entries.length)
+      for (const entry of entries) assert(notes[entry.url]?.includes('Synergies'), entry.name)
+    }
+    const cards = entries.flatMap(entry => entry.items || [entry])
+    assert.equal(html.match(/<article\b/g).length, entries.length, page.file)
+    assert.equal(html.match(/class="card-image"/g).length, cards.length, page.file)
+    for (const card of cards) {
+      assert(card.nameZh && html.includes('<span lang="zh-Hant">' + card.nameZh + '</span>'))
+      assert(html.includes('src="' + card.image + '"'))
+    }
+  }
+}
+console.log('Verified ' + pages.length + ' pages and ' + images.size + ' local images.')

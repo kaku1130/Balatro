@@ -1,0 +1,14 @@
+@media(min-width:1025px){.page-scroll>main,.page-scroll>footer,.page-scroll>section{width:50%;max-width:none;margin-inline:auto}
+.page-scroll>section .filters{min-width:min(100%,350px)}
+}
+
+/* Dark-background colors for Wiki suit symbols and effect text. */
+.ink-spade{color:#bca6ff}
+.ink-club{color:#69d9be}
+.ink-heart{color:#ff7095}
+.ink-diamond{color:#ff9766}
+.ink-edition{color:#a0afff}
+.ink-hand{color:#dda2ff}
+.suit-icon{font:1.2em/1 "Segoe UI Symbol",sans-serif;vertical-align:-.05em}
+main .hl-xmult,main .hl-xmult *,#tools .code .hl-xmult{background-color:#b52f40;color:#fff}
+main .code .hl-purple,#tools .code .hl-purple{color:#c79aef}

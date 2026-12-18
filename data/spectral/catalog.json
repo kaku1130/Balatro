@@ -1,0 +1,146 @@
+[
+  {
+    "name": "Familiar",
+    "nameZh": "熟悉",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Familiar",
+    "id": "Familiar",
+    "image": "assets/shared/images/spectral-familiar-877b157e.webp",
+    "effect": "Destroy <span class=\"hl-orange\"><b>1</b></span> random card in your hand, but add <span class=\"hl-orange\"><b>3</b></span> random <span class=\"hl-orange\"><b>Enhanced</b></span> <span class=\"hl-orange\"><b>face cards</b></span> instead."
+  },
+  {
+    "name": "Grim",
+    "nameZh": "無情",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Grim",
+    "id": "Grim",
+    "image": "assets/shared/images/spectral-grim-a25618e5.webp",
+    "effect": "Destroy <span class=\"hl-orange\"><b>1</b></span> random card in your hand, but add <span class=\"hl-orange\"><b>2</b></span> random <span class=\"hl-orange\"><b>Enhanced</b></span> <span class=\"hl-orange\"><b>Aces</b></span> instead."
+  },
+  {
+    "name": "Incantation",
+    "nameZh": "咒語",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Incantation",
+    "id": "Incantation",
+    "image": "assets/shared/images/spectral-incantation-e4fafc84.webp",
+    "effect": "Destroy <span class=\"hl-orange\"><b>1</b></span> random card in your hand, but add <span class=\"hl-orange\"><b>4</b></span> random <span class=\"hl-orange\"><b>Enhanced</b></span> <span class=\"hl-orange\"><b>numbered cards</b></span> instead."
+  },
+  {
+    "name": "Talisman",
+    "nameZh": "護身符",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Talisman",
+    "id": "Talisman",
+    "image": "assets/spectral/images/spectral-talisman-4b3fb8a5.webp",
+    "effect": "Add a <span class=\"hl-orange\"><b>Gold Seal</b></span> to <span class=\"hl-orange\"><b>1</b></span> selected card."
+  },
+  {
+    "name": "Aura",
+    "nameZh": "光環",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Aura",
+    "id": "Aura",
+    "image": "assets/spectral/images/spectral-aura-823d5de7.webp",
+    "effect": "Add <span class=\"ink-edition\">Foil</span>, <span class=\"ink-edition\">Holographic</span>, or <span class=\"ink-edition\">Polychrome</span> edition (determined at random) to <span class=\"hl-orange\"><b>1</b></span> selected card in hand."
+  },
+  {
+    "name": "Wraith",
+    "nameZh": "幻影",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Wraith",
+    "id": "Wraith",
+    "image": "assets/shared/images/spectral-wraith-4776d699.webp",
+    "effect": "Creates a random <span class=\"hl-red\"><b>Rare</b></span> <span class=\"hl-orange\"><b>Joker</b></span> (must have room), but sets money to <b><span class=\"hl-yellow\">$0</span></b>."
+  },
+  {
+    "name": "Sigil",
+    "nameZh": "魔符",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Sigil",
+    "id": "Sigil",
+    "image": "assets/spectral/images/spectral-sigil-a56d1e5d.webp",
+    "effect": "Converts all cards in hand to a single random suit."
+  },
+  {
+    "name": "Ouija",
+    "nameZh": "占卜板",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Ouija",
+    "id": "Ouija",
+    "image": "assets/spectral/images/spectral-ouija-c9691675.webp",
+    "effect": "Converts all cards in hand to a single random rank, but <span class=\"hl-red\"><b>-1</b></span> Hand Size."
+  },
+  {
+    "name": "Ectoplasm",
+    "nameZh": "靈質",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Ectoplasm",
+    "id": "Ectoplasm",
+    "image": "assets/spectral/images/spectral-ectoplasm-4c1872e4.webp",
+    "effect": "Add <span class=\"ink-edition\">Negative</span> to a random <span class=\"hl-orange\"><b>Joker</b></span>, but <span class=\"hl-red\"><b>-1</b></span> Hand Size, plus another <span class=\"hl-red\"><b>-1</b></span> hand size for each time Ectoplasm has been used this run, e.g. using Ectoplasm 3 times in the same run decreases hand size by a total of 6 (1+2+3)"
+  },
+  {
+    "name": "Immolate",
+    "nameZh": "犧牲",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Immolate",
+    "id": "Immolate",
+    "image": "assets/spectral/images/spectral-immolate-22adaf5f.webp",
+    "effect": "Destroys <span class=\"hl-orange\"><b>5</b></span> random cards in hand, but gain <b><span class=\"hl-yellow\">$20</span></b>."
+  },
+  {
+    "name": "Ankh",
+    "nameZh": "安卡",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Ankh",
+    "id": "Ankh",
+    "image": "assets/spectral/images/spectral-ankh-96e18dc2.webp",
+    "effect": "Creates a copy of 1 of your Jokers at random, then destroys the others, leaving you with two identical Jokers. (Editions are also copied, except Negative)"
+  },
+  {
+    "name": "Deja Vu",
+    "nameZh": "既視感",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Deja_Vu",
+    "id": "Deja&#95;Vu",
+    "image": "assets/spectral/images/spectral-deja-vu-b6d1bdcd.webp",
+    "effect": "Adds a <span class=\"hl-red\"><b>Red Seal</b></span> to <span class=\"hl-orange\"><b>1</b></span> selected card."
+  },
+  {
+    "name": "Hex",
+    "nameZh": "妖術",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Hex",
+    "id": "Hex",
+    "image": "assets/shared/images/spectral-hex-397edfa5.webp",
+    "effect": "Adds <span class=\"ink-edition\">Polychrome</span> to a random <span class=\"hl-orange\"><b>Joker</b></span>, and destroys the rest."
+  },
+  {
+    "name": "Trance",
+    "nameZh": "入迷",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Trance",
+    "id": "Trance",
+    "image": "assets/spectral/images/spectral-trance-c3a097df.webp",
+    "effect": "Adds a <span class=\"hl-blue\"><b>Blue Seal</b></span> to 1 selected card."
+  },
+  {
+    "name": "Medium",
+    "nameZh": "靈媒",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Medium",
+    "id": "Medium",
+    "image": "assets/spectral/images/spectral-medium-f8c33d0d.webp",
+    "effect": "Adds a <span class=\"hl-purple\"><b>Purple Seal</b></span> to 1 selected card."
+  },
+  {
+    "name": "Cryptid",
+    "nameZh": "傳說動物",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Cryptid",
+    "id": "Cryptid",
+    "image": "assets/shared/images/spectral-cryptid-b14b2780.webp",
+    "effect": "Creates 2 exact copies (including Enhancements, Editions and Seals) of a selected card in your hand."
+  },
+  {
+    "name": "The Soul",
+    "nameZh": "靈魂",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#The_Soul",
+    "id": "The&#95;Soul",
+    "image": "assets/shared/images/spectral-the-soul-53436e65.webp",
+    "effect": "Creates a <span class=\"hl-purple\"><b>Legendary</b></span> Joker.<br />\n<p><b>(Must have room)</b>\n</p><p><br />\n<i>Artwork: This card is animated, with the gem beating like a heart, or perhaps something inside is trying to break out...</i> \n</p>"
+  },
+  {
+    "name": "Black Hole",
+    "nameZh": "黑洞",
+    "url": "https://balatrogame.fandom.com/wiki/Spectral_Cards#Black_Hole",
+    "id": "Black&#95;Hole",
+    "image": "assets/shared/images/spectral-black-hole-2bf3e4f5.webp",
+    "effect": "Upgrades every <span class=\"ink-hand\">poker hand</span> (including secret hands not yet discovered) by one level."
+  }
+]

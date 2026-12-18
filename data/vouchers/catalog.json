@@ -1,0 +1,401 @@
+[
+  {
+    "items": [
+      {
+        "name": "Overstock",
+        "nameZh": "存貨過多",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Overstock",
+        "id": "Overstock",
+        "image": "assets/vouchers/images/overstock-e0fd0e3f.webp",
+        "effect": "<span class=\"hl-orange\"><b>+1</b></span> card slot available in shop (to 3 slots)"
+      },
+      {
+        "name": "Overstock Plus",
+        "nameZh": "存貨過多增強版",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Overstock_Plus",
+        "id": "Overstock&#95;Plus",
+        "image": "assets/vouchers/images/overstock-plus-13d6321e.webp",
+        "effect": "<span class=\"hl-orange\"><b>+1</b></span> card slot available in shop (to 4 slots)"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Spend a total of $2500 at the shop</div><div class=\"info\"><strong>Notes</strong> Also immediately restocks any empty card slots in the Shop when purchased</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Clearance Sale",
+        "nameZh": "清倉拍賣",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Clearance_Sale",
+        "id": "Clearance&#95;Sale",
+        "image": "assets/vouchers/images/clearance-sale-0d0421d8.webp",
+        "effect": "All cards and packs in shop are <span class=\"hl-orange\"><b>25%</b></span> off"
+      },
+      {
+        "name": "Liquidation",
+        "nameZh": "清算",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Liquidation",
+        "id": "Liquidation",
+        "image": "assets/vouchers/images/liquidation-17510276.webp",
+        "effect": "All cards and packs in shop are <span class=\"hl-orange\"><b>50%</b></span> off"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Redeem at least 10 Voucher cards in one run</div><div class=\"info\"><strong>Notes</strong> Also reduces the sell value of your present jokers<br /><br />Prices are rounded half down</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Hone",
+        "nameZh": "磨刀石",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Hone",
+        "id": "Hone",
+        "image": "assets/vouchers/images/hone-9b412c5e.webp",
+        "effect": "Foil, Holographic, and Polychrome cards appear <span class=\"hl-orange\"><b>2x</b></span> more often"
+      },
+      {
+        "name": "Glow Up",
+        "nameZh": "閃亮亮",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Glow_Up",
+        "id": "Glow&#95;Up",
+        "image": "assets/vouchers/images/glow-up-69a8ea09.webp",
+        "effect": "Foil, Holographic, and Polychrome cards appear <span class=\"hl-orange\"><b>4x</b></span> more often"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Have at least 5 Joker cards with Foil, Holographic, or Polychrome (or Negative) effect</div><div class=\"info\"><strong>Notes</strong> Polychrome on Jokers actually appears 3x more often for Hone and 7x more often for Glow Up</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Reroll Surplus",
+        "nameZh": "多次重摋",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Reroll_Surplus",
+        "id": "Reroll&#95;Surplus",
+        "image": "assets/vouchers/images/reroll-surplus-0b13883a.webp",
+        "effect": "Rerolls cost <span class=\"hl-yellow\"><b>$2</b></span> less"
+      },
+      {
+        "name": "Reroll Glut",
+        "nameZh": "重摋加強版",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Reroll_Glut",
+        "id": "Reroll&#95;Glut",
+        "image": "assets/vouchers/images/reroll-glut-94e5e12a.webp",
+        "effect": "Rerolls cost an additional <span class=\"hl-yellow\"><b>$2</b></span> less"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Reroll the shop a total of 100 times</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Crystal Ball",
+        "nameZh": "水晶球",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Crystal_Ball",
+        "id": "Crystal&#95;Ball",
+        "image": "assets/vouchers/images/crystal-ball-0b07a031.webp",
+        "effect": "<span class=\"hl-orange\"><b>+1</b></span> consumable slot"
+      },
+      {
+        "name": "Omen Globe",
+        "nameZh": "預兆地球儀",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Omen_Globe",
+        "id": "Omen&#95;Globe",
+        "image": "assets/vouchers/images/omen-globe-362768e8.webp",
+        "effect": "<span class=\"hl-sblue\"><b>Spectral</b></span> cards may appear in any of the <span class=\"hl-orange\"><b>Arcana Packs</b></span>"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Use a total of 25 Tarot cards from booster packs</div><div class=\"info\"><strong>Notes</strong> Omen Globe has a 20% individual chance to replace the Tarot card with a Spectral card for every card in the Arcana Pack</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Telescope",
+        "nameZh": "望遠鏡",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Telescope",
+        "id": "Telescope",
+        "image": "assets/vouchers/images/telescope-78d2dad7.webp",
+        "effect": "<span class=\"hl-orange\"><b>Celestial Packs</b></span> always contain the <span class=\"hl-cyan\"><b>Planet</b></span> card for your most played <span class=\"hl-orange\"><b>poker hand</b></span>"
+      },
+      {
+        "name": "Observatory",
+        "nameZh": "天文台",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Observatory",
+        "id": "Observatory",
+        "image": "assets/vouchers/images/observatory-1f5113b4.webp",
+        "effect": "<span class=\"hl-cyan\"><b>Planet</b></span> cards in your <span class=\"hl-orange\"><b>consumable</b></span> area give <b><span class=\"hl-xmult\">X1.5</span>&#160;Mult</b> for their specified <span class=\"hl-orange\"><b>poker hand</b></span>"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Use a total of 25 Planet cards from booster packs</div><div class=\"info\"><strong>Notes</strong> Telescope picks the higher tier hand in case of multiple most played hands</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Grabber",
+        "nameZh": "搶奪者",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Grabber",
+        "id": "Grabber",
+        "image": "assets/vouchers/images/grabber-79fa1df4.webp",
+        "effect": "Permanently gain <span class=\"hl-blue\"><b>+1</b></span> hand per round"
+      },
+      {
+        "name": "Nacho Tong",
+        "nameZh": "唐納喬",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Nacho_Tong",
+        "id": "Nacho&#95;Tong",
+        "image": "assets/vouchers/images/nacho-tong-28808fcf.webp",
+        "effect": "Permanently gain an additional <span class=\"hl-blue\"><b>+1</b></span> hand per round"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Play a total of 2500 cards</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Wasteful",
+        "nameZh": "浪費",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Wasteful",
+        "id": "Wasteful",
+        "image": "assets/vouchers/images/wasteful-2cb4b366.webp",
+        "effect": "Permanently gain <span class=\"hl-red\"><b>+1</b></span> discard each round"
+      },
+      {
+        "name": "Recyclomancy",
+        "nameZh": "回收魔法",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Recyclomancy",
+        "id": "Recyclomancy",
+        "image": "assets/vouchers/images/recyclomancy-dea126a3.webp",
+        "effect": "Permanently gain an additional <span class=\"hl-red\"><b>+1</b></span> discard each round"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Discard a total of 2500 cards</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Tarot Merchant",
+        "nameZh": "塔羅牌商家",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Tarot_Merchant",
+        "id": "Tarot&#95;Merchant",
+        "image": "assets/vouchers/images/tarot-merchant-a7337cb1.webp",
+        "effect": "<span class=\"hl-purple\"><b>Tarot</b></span> cards appear <span class=\"hl-orange\"><b>2X</b></span> more frequently in the shop"
+      },
+      {
+        "name": "Tarot Tycoon",
+        "nameZh": "塔羅大亨",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Tarot_Tycoon",
+        "id": "Tarot&#95;Tycoon",
+        "image": "assets/vouchers/images/tarot-tycoon-bd7b65fd.webp",
+        "effect": "<span class=\"hl-purple\"><b>Tarot</b></span> cards appear <span class=\"hl-orange\"><b>4X</b></span> more frequently in the shop"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Buy a total of 50 Tarot cards from the shop</div><div class=\"info\"><strong>Notes</strong> For details, see The Shop#Vouchers</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Planet Merchant",
+        "nameZh": "行星牌商家",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Planet_Merchant",
+        "id": "Planet&#95;Merchant",
+        "image": "assets/vouchers/images/planet-merchant-b124f39a.webp",
+        "effect": "<span class=\"hl-cyan\"><b>Planet</b></span> cards appear <span class=\"hl-orange\"><b>2X</b></span> more frequently in the shop"
+      },
+      {
+        "name": "Planet Tycoon",
+        "nameZh": "行星大亨",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Planet_Tycoon",
+        "id": "Planet&#95;Tycoon",
+        "image": "assets/vouchers/images/planet-tycoon-34933117.webp",
+        "effect": "<span class=\"hl-cyan\"><b>Planet</b></span> cards appear <span class=\"hl-orange\"><b>4X</b></span> more frequently in the shop"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Buy a total of 50 Planet cards from the shop</div><div class=\"info\"><strong>Notes</strong> For details, see The Shop#Vouchers</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Seed Money",
+        "nameZh": "種子資金",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Seed_Money",
+        "id": "Seed&#95;Money",
+        "image": "assets/vouchers/images/seed-money-48ef5d24.webp",
+        "effect": "Raise the cap on interest earned in each round to <span class=\"hl-yellow\"><b>$10</b></span>"
+      },
+      {
+        "name": "Money Tree",
+        "nameZh": "金錢樹",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Money_Tree",
+        "id": "Money&#95;Tree",
+        "image": "assets/vouchers/images/money-tree-6b22dab5.webp",
+        "effect": "Raise the cap on interest earned in each round to <span class=\"hl-yellow\"><b>$20</b></span>"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Max out the interest per round earnings for ten consecutive rounds</div><div class=\"info\"><strong>Notes</strong> Does nothing when playing the Green Deck.</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Blank",
+        "nameZh": "空白",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Blank",
+        "id": "Blank",
+        "image": "assets/vouchers/images/blank-8f72b33a.webp",
+        "effect": "<span class=\"hl-gray\"><b>Does nothing?</b></span>"
+      },
+      {
+        "name": "Antimatter",
+        "nameZh": "反物質",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Antimatter",
+        "id": "Antimatter",
+        "image": "assets/vouchers/images/antimatter-318ea5d0.webp",
+        "effect": "<span class=\"hl-sblue\"><b>+1</b></span> Joker slot"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Redeem Blank 10 total times</div><div class=\"info\"><strong>Notes</strong> The Antimatter Voucher is always displayed in game as if it was a negative edition and applies the same effect as negative Jokers</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Magic Trick",
+        "nameZh": "魔術",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Magic_Trick",
+        "id": "Magic&#95;Trick",
+        "image": "assets/vouchers/images/magic-trick-c455424e.webp",
+        "effect": "<span class=\"hl-orange\"><b>Playing cards</b></span> can be purchased from the <span class=\"hl-orange\"><b>shop</b></span>"
+      },
+      {
+        "name": "Illusion",
+        "nameZh": "幻想",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Illusion",
+        "id": "Illusion",
+        "image": "assets/vouchers/images/illusion-b0a4736a.webp",
+        "effect": "<span class=\"hl-orange\"><b>Playing cards</b></span> in shop may have an <span class=\"hl-sblue\"><b>Enhancement</b></span>, <span class=\"hl-sblue\"><b>Edition</b></span>, and/or a <span class=\"hl-orange\"><b>Seal</b></span>"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Buy a total of 20 Playing cards from the shop</div><div class=\"info\"><strong>Notes</strong> Illusion is currently (v1.0.1o-FULL) bugged, and cards in the shop cannot have seals, only enhancements and/or editions, and is unaffected by Hone/Glow Up.</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Hieroglyph",
+        "nameZh": "象形文字",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Hieroglyph",
+        "id": "Hieroglyph",
+        "image": "assets/vouchers/images/hieroglyph-a77ec1f8.webp",
+        "effect": "<span class=\"hl-orange\"><b>-1</b></span> Ante, <br /> <span class=\"hl-blue\"><b>-1</b></span> hand each round"
+      },
+      {
+        "name": "Petroglyph",
+        "nameZh": "岩石雕刻",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Petroglyph",
+        "id": "Petroglyph",
+        "image": "assets/vouchers/images/petroglyph-feba5564.webp",
+        "effect": "<span class=\"hl-orange\"><b>-1</b></span> Ante, <br /> <span class=\"hl-red\"><b>-1</b></span> discard each round"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Reach Ante level 12</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Director's Cut",
+        "nameZh": "導演佳作",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Director%27s_Cut",
+        "id": "Director&#39;s&#95;Cut",
+        "image": "assets/vouchers/images/director-s-cut-daca323a.webp",
+        "effect": "Reroll Boss Blind <span class=\"hl-orange\"><b>1</b></span> time per Ante, <span class=\"hl-yellow\"><b>$10</b></span> per roll"
+      },
+      {
+        "name": "Retcon",
+        "nameZh": "修訂佳作",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Retcon",
+        "id": "Retcon",
+        "image": "assets/vouchers/images/retcon-3c6c28c5.webp",
+        "effect": "Reroll Boss Blind <span class=\"hl-orange\"><b>unlimited</b></span> times, <span class=\"hl-yellow\"><b>$10</b></span> per roll"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Discover 25 Blinds</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Paint Brush",
+        "nameZh": "油漆刷",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Paint_Brush",
+        "id": "Paint&#95;Brush",
+        "image": "assets/vouchers/images/paint-brush-5ca4b2f6.webp",
+        "effect": "<span class=\"hl-orange\"><b>+1</b></span> Hand Size"
+      },
+      {
+        "name": "Palette",
+        "nameZh": "調色板",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Palette",
+        "id": "Palette",
+        "image": "assets/vouchers/images/palette-f1c8d666.webp",
+        "effect": "<span class=\"hl-orange\"><b>+1</b></span> Hand Size again"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Reduce your hand size down to 5 cards</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Magnet",
+        "nameZh": "磁鐵",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Vouchers_(demo_version):~:text=Magnet",
+        "id": "Magnet",
+        "image": "assets/vouchers/images/magnet-4a7f7267.webp",
+        "effect": "Your 1 most played card this run is always drawn to hand at start of round"
+      },
+      {
+        "name": "Electromagnet",
+        "nameZh": "電磁鐵",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Vouchers_(demo_version):~:text=Electromagnet",
+        "id": "Electromagnet",
+        "image": "assets/vouchers/images/electromagnet-d77d145b.webp",
+        "effect": "Your 3 most played cards are always drawn to your hand first"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Play one card at least 10 times in one run</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Pattern",
+        "nameZh": "圖樣",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Vouchers_(demo_version):~:text=Pattern",
+        "id": "Pattern",
+        "image": "assets/vouchers/images/pattern-a41ce544.webp",
+        "effect": "Spawns your all time most used Tarot/Planet card, if you have room"
+      },
+      {
+        "name": "Tesselation",
+        "nameZh": "鑲嵌圖案",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Vouchers_(demo_version):~:text=Tesselation",
+        "id": "Tesselation",
+        "image": "assets/vouchers/images/tesselation-ebe45107.webp",
+        "effect": "Spawns your all time most used Joker card, if you have room"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Buy the Polychrome edition of your most used Joker from the shop</div>"
+  },
+  {
+    "items": [
+      {
+        "name": "Silver Spoon",
+        "nameZh": "銀湯匙",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Vouchers_(demo_version):~:text=Silver%20Spoon",
+        "id": "Silver_Spoon",
+        "image": "assets/vouchers/images/silver-spoon-08e84777.webp",
+        "effect": "Start your next run with a bonus of $5"
+      },
+      {
+        "name": "Heirloom",
+        "nameZh": "傳家寶",
+        "url": "https://balatrogame.fandom.com/wiki/Vouchers#Vouchers_(demo_version):~:text=Heirloom",
+        "id": "Heirloom",
+        "image": "assets/vouchers/images/heirloom-f5e34941.webp",
+        "effect": "Start your next run with a bonus of $15"
+      }
+    ],
+    "details": "<div class=\"info\"><strong>Unlock condition</strong> Use the Silver Spoon in 3 consecutive runs</div>"
+  }
+]

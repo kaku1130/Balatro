@@ -1,0 +1,12 @@
+.hl-chips{color:#79bdff}
+.hl-mult{color:#ff887e}
+.hl-cyan{color:#6fe1f5}
+label{display:block;color:#9daec5;font-size:12px;margin-top:7px}
+small{color:#adbdd3}
+em{color:#dda2ff}
+article{font-size:14px}
+article h3{margin:0;font-size:20px}
+section h3{margin-top:24px;color:#8cdbef}
+section aside{justify-content:flex-start;gap:10px 20px}
+#cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr))}
+main{--card-color:#6fe1f5}

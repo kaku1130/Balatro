@@ -1,0 +1,4 @@
+main{overflow-wrap:anywhere}
+article>div:last-child{min-width:0}
+main section{overflow-x:auto}
+main span{white-space:normal!important}

@@ -1,0 +1,5 @@
+main td img{max-width:85px;margin:3px}
+main th[colspan="4"]{color:#ffcf82;font-size:17px}
+main td:first-child{min-width:186px}
+main td:last-child{min-width:185px}
+main .scroll{clear:both}

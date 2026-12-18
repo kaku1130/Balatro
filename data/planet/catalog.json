@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Pluto",
+    "nameZh": "冥王星",
+    "url": "https://balatrogame.fandom.com/wiki/Planet_Cards#Pluto",
+    "id": "Pluto",
+    "image": "assets/planet/images/planet-pluto-fca1d22d.webp",
+    "effect": "<small><b>Dwarf Planet</b></small><div><span style=\"color:#ff8f00;\"><b>High Card</b></span></div><label>Addition</label><b><span class=\"hl-mult\">+1</span>&#160;Mult</b> and <span class=\"hl-chips\"><b>+10</b></span>&#160;<b>Chips</b><label>Hand Base Score</label><b><span class=\"hl-mult\">1</span>&#160;Mult</b> x <span class=\"hl-chips\"><b>5</b></span>&#160;<b>Chips</b>"
+  },
+  {
+    "name": "Mercury",
+    "nameZh": "水星",
+    "url": "https://balatrogame.fandom.com/wiki/Planet_Cards#Mercury",
+    "id": "Mercury",
+    "image": "assets/planet/images/planet-mercury-fc32b852.webp",
+    "effect": "<small><b>Planet</b></small><div><span style=\"color:#ff8f00;\"><b>Pair</b></span></div><label>Addition</label><b><span class=\"hl-mult\">+1</span>&#160;Mult</b> and <span class=\"hl-chips\"><b>+15</b></span>&#160;<b>Chips</b><label>Hand Base Score</label><b><span class=\"hl-mult\">2</span>&#160;Mult</b> x <span class=\"hl-chips\"><b>10</b></span>&#160;<b>Chips</b>"
+  },
+  {
+    "name": "Uranus",
+    "nameZh": "天王星",
+    "url": "https://balatrogame.fandom.com/wiki/Planet_Cards#Uranus",
+    "id": "Uranus",
+    "image": "assets/planet/images/planet-uranus-e4b40e42.webp",
+    "effect": "<small><b>Planet</b></small><div><span style=\"color:#ff8f00;\"><b>Two Pair</b></span></div><label>Addition</label><b><span class=\"hl-mult\">+1</span>&#160;Mult</b> and <span class=\"hl-chips\"><b>+20</b></span>&#160;<b>Chips</b><label>Hand Base Score</label><b><span class=\"hl-mult\">2</span>&#160;Mult</b> x <span class=\"hl-chips\"><b>20</b></span>&#160;<b>Chips</b>"
+  },
+  {
+    "name": "Venus",
+    "nameZh": "金星",
+    "url": "https://balatrogame.fandom.com/wiki/Planet_Cards#Venus",
+    "id": "Venus",
+    "image": "assets/planet/images/planet-venus-0b9735d2.webp",
+    "effect": "<small><b>Planet</b></small><div><span style=\"color:#ff8f00;\"><b>Three of a Kind</b></span></div><label>Addition</label><b><span class=\"hl-mult\">+2</span>&#160;Mult</b> and <span class=\"hl-chips\"><b>+20</b></span>&#160;<b>Chips</b><label>Hand Base Score</label><b><span class=\"hl-mult\">3</span>&#160;Mult</b> x <span class=\"hl-chips\"><b>30</b></span>&#160;<b>Chips</b>"
+  },
+  {
+    "name": "Saturn",
+    "nameZh": "土星",
+    "url": "https://balatrogame.fandom.com/wiki/Planet_Cards#Saturn",
+    "id": "Saturn",
+    "image": "assets/planet/images/planet-saturn-3fbf371e.webp",
+    "effect": "<small><b>Planet</b></small><div><span style=\"color:#ff8f00;\"><b>Straight</b></span></div><label>Addition</label><b><span class=\"hl-mult\">+3</span>&#160;Mult</b> and <span class=\"hl-chips\"><b>+30</b></span>&#160;<b>Chips</b><label>Hand Base Score</label><b><span class=\"hl-mult\">4</span>&#160;Mult</b> x <span class=\"hl-chips\"><b>30</b></span>&#160;<b>Chips</b>"
+  },
+  {
+    "name": "Jupiter",
+    "nameZh": "木星",
+    "url": "https://balatrogame.fandom.com/wiki/Planet_Cards#Jupiter",
+    "id": "Jupiter",
+    "image": "assets/planet/images/planet-jupiter-da8da47f.webp",
+    "effect": "<small><b>Planet</b></small><div><span style=\"color:#ff8f00;\"><b>Flush</b></span></div><label>Addition</label><b><span class=\"hl-mult\">+2</span>&#160;Mult</b> and <span class=\"hl-chips\"><b>+15</b></span>&#160;<b>Chips</b><label>Hand Base Score</label><b><span class=\"hl-mult\">4</span>&#160;Mult</b> x <span class=\"hl-chips\"><b>35</b></span>&#160;<b>Chips</b>"
+  },
+  {
+    "name": "Earth",
+    "nameZh": "地球",
+    "url": "https://balatrogame.fandom.com/wiki/Planet_Cards#Earth",
+    "id": "Earth",
+    "image": "assets/planet/images/planet-earth-f5e6bbe8.webp",
+    "effect": "<small><b>Planet</b></small><div><span style=\"color:#ff8f00;\"><b>Full House</b></span></div><label>Addition</label><b><span class=\"hl-mult\">+2</span>&#160;Mult</b> and <span class=\"hl-chips\"><b>+25</b></span>&#160;<b>Chips</b><label>Hand Base Score</label><b><span class=\"hl-mult\">4</span>&#160;Mult</b> x <span class=\"hl-chips\"><b>40</b></span>&#160;<b>Chips</b>"
+  },
+  {
+    "name": "Mars",
+    "nameZh": "火星",
+    "url": "https://balatrogame.fandom.com/wiki/Planet_Cards#Mars",
+    "id": "Mars",
+    "image": "assets/planet/images/planet-mars-3779b28c.webp",
+    "effect": "<small><b>Planet</b></small><div><span style=\"color:#ff8f00;\"><b>Four of a Kind</b></span></div><label>Addition</label><b><span class=\"hl-mult\">+3</span>&#160;Mult</b> and <span class=\"hl-chips\"><b>+30</b></span>&#160;<b>Chips</b><label>Hand Base Score</label><b><span class=\"hl-mult\">7</span>&#160;Mult</b> x <span class=\"hl-chips\"><b>60</b></span>&#160;<b>Chips</b>"
+  },
+  {
+    "name": "Neptune",
+    "nameZh": "海王星",
+    "url": "https://balatrogame.fandom.com/wiki/Planet_Cards#Neptune",
+    "id": "Neptune",
+    "image": "assets/planet/images/planet-neptune-5d629f17.webp",
+    "effect": "<small><b>Planet</b></small><div><span style=\"color:#ff8f00;\"><b>Straight Flush</b></span></div><label>Addition</label><b><span class=\"hl-mult\">+4</span>&#160;Mult</b> and <span class=\"hl-chips\"><b>+40</b></span>&#160;<b>Chips</b><label>Hand Base Score</label><b><span class=\"hl-mult\">8</span>&#160;Mult</b> x <span class=\"hl-chips\"><b>100</b></span>&#160;<b>Chips</b>"
+  },
+  {
+    "name": "Planet X",
+    "nameZh": "X行星",
+    "url": "https://balatrogame.fandom.com/wiki/Planet_Cards#Planet_X",
+    "id": "Planet&#95;X",
+    "image": "assets/planet/images/planet-x-bb41862a.webp",
+    "effect": "<small><b>Planet?</b> · <em>Secret Planets</em></small><div><span style=\"color:#ff8f00;\"><b>Five of a Kind</b></span></div><label>Addition</label><b><span class=\"hl-mult\">+3</span>&#160;Mult</b> and <span class=\"hl-chips\"><b>+35</b></span>&#160;<b>Chips</b><label>Hand Base Score</label><b><span class=\"hl-mult\">12</span>&#160;Mult</b> x <span class=\"hl-chips\"><b>120</b></span>&#160;<b>Chips</b>"
+  },
+  {
+    "name": "Ceres",
+    "nameZh": "穀神星",
+    "url": "https://balatrogame.fandom.com/wiki/Planet_Cards#Ceres",
+    "id": "Ceres",
+    "image": "assets/planet/images/planet-ceres-a241db15.webp",
+    "effect": "<small><b>Dwarf Planet</b> · <em>Secret Planets</em></small><div><span style=\"color:#ff8f00;\"><b>Flush House</b></span></div><label>Addition</label><b><span class=\"hl-mult\">+4</span>&#160;Mult</b> and <span class=\"hl-chips\"><b>+40</b></span>&#160;<b>Chips</b><label>Hand Base Score</label><b><span class=\"hl-mult\">14</span>&#160;Mult</b> x <span class=\"hl-chips\"><b>140</b></span>&#160;<b>Chips</b>"
+  },
+  {
+    "name": "Eris",
+    "nameZh": "鬩神星",
+    "url": "https://balatrogame.fandom.com/wiki/Planet_Cards#Eris",
+    "id": "Eris",
+    "image": "assets/planet/images/planet-eris-325bf6fb.webp",
+    "effect": "<small><b>Dwarf Planet</b> · <em>Secret Planets</em></small><div><span style=\"color:#ff8f00;\"><b>Flush Five</b></span></div><label>Addition</label><b><span class=\"hl-mult\">+3</span>&#160;Mult</b> and <span class=\"hl-chips\"><b>+50</b></span>&#160;<b>Chips</b><label>Hand Base Score</label><b><span class=\"hl-mult\">16</span>&#160;Mult</b> x <span class=\"hl-chips\"><b>160</b></span>&#160;<b>Chips</b>"
+  }
+]

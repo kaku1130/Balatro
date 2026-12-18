@@ -1,0 +1,87 @@
+body{background:#090d12;max-width:none;padding:0;color:#e3e8ee}
+header{position:sticky;top:0;z-index:5;background:#040609f7;border-bottom:1px solid #242c37;margin:0;padding:9px 3vw;min-height:64px}
+h1{font-size:20px;letter-spacing:1px}
+header h1{display:flex;align-items:center}
+header h1 img{width:min(132px,38vw);height:auto;margin:0}
+h1 b{font-size:15px;color:#9caabb;font-weight:500;margin-left:12px}
+button,input{background:#141c26;border-color:#2a3746;border-radius:7px;padding:7px 12px;font-size:14px}
+button{cursor:pointer}
+button:hover{border-color:#8298b3}
+button[aria-pressed=true]{background:#253954;border-color:#6398d6;color:white}
+section,main,footer{width:94%;max-width:2060px;margin:auto}
+section{display:flex;align-items:center;gap:24px;padding:20px 0;flex-wrap:wrap}
+input{width:clamp(200px,20vw,340px);padding:11px 14px}
+.filters{display:flex;flex-wrap:wrap;gap:10px 24px;flex:1}
+.group{display:flex;align-items:center;flex-wrap:wrap;gap:5px}
+.group strong{font-size:13px;color:#9caabb;width:46px}
+.group button{padding:5px 9px;min-width:38px}
+.group .code{cursor:pointer;font: bold 16px system-ui;background:#141c26;border:1px solid #2a3746}
+.group .code[aria-pressed=true]{border-color:#82b6ef;background:#253954}
+.group .code:hover{border-color:#8298b3;text-decoration:none}
+.stats{display:flex;align-items:center;gap:14px}
+output{color:#bdcfe5;font-variant-numeric:tabular-nums}
+footer{padding:20px 0}
+#tip{z-index:10}
+@media(max-width:850px){section{gap:12px}
+input,.filters{flex:1 1 100%}
+.stats{order:-1;margin-left:auto}
+input{order:-2;flex:1;min-width:125px}
+.group button{font-size:12px;padding:5px 6px}
+.group strong{width:40px}
+
+}
+@media(max-width:520px){h1 b{display:none}
+header{gap:4px}
+.group{gap:3px}
+.group .code{min-width:33px}
+.filters{gap:8px}
+.stats{gap:6px}
+.group button{padding:5px}
+section{padding:14px 0}
+}
+
+.gallery{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.joker{text-align:center;padding:18px 12px;background:#121923;border:1px solid #263343;border-radius:12px}
+.joker:hover{border-color:#617da3}
+
+.joker .card-heading{display:grid;grid-template-columns:40px minmax(0,1fr) 40px;align-items:center}
+.joker .number{justify-self:start;font:500 14px ui-monospace,monospace;color:#a4b4c6}
+.joker .code{justify-self:end;min-width:0;padding:6px 0 6px 4px;font-size:17px}
+.joker .effect img{width:20px;height:auto;margin:0;vertical-align:middle}
+@media(max-width:460px){
+ .joker{padding:12px 6px}
+ .joker .card-heading{grid-template-columns:34px minmax(0,1fr) 34px}
+ .joker .number{font-size:12px}
+ .joker .code{font-size:14px}
+}
+main .joker .card-heading h1{margin:0;font-size:clamp(20px,2vw,28px);line-height:1.35;letter-spacing:normal;text-wrap:balance}
+main .joker h3.effect{font-size:clamp(16px,1.3vw,19px);font-weight:600}
+@media(max-width:520px){
+  main .joker .card-heading h1{font-size:clamp(16px,4.5vw,20px)}
+  main .joker h3.effect{font-size:15px}
+}
+
+.joker-contents{margin:16px auto 0;border-top:1px solid #2a3646;padding-top:10px}
+.joker-contents summary{display:flex;align-items:center;justify-content:center;gap:9px;list-style:none;cursor:pointer;min-height:36px;font-size:15px;font-weight:600;color:#bbd2ec;border-radius:7px}
+.joker-contents summary::-webkit-details-marker{display:none}
+.joker-contents summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.joker-contents[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.joker-contents summary:is(:hover,:focus-visible){background:#1c2b3e;color:#fff}
+.wiki-copy{max-width:74ch;margin:12px auto 0;text-align:left;line-height:1.7;overflow-wrap:anywhere;padding:0 8px 8px;color:#d3dce7}
+.wiki-copy :is(h2,h3,h4){margin:20px 0 8px;line-height:1.4}
+.wiki-copy h2{font-size:20px;color:#f3d48b}
+.wiki-copy h3{font-size:17px;color:#aecff2}
+.wiki-copy p{margin:8px 0}
+.wiki-copy ul,.wiki-copy ol{padding-left:1.35em;margin:6px 0}
+.wiki-copy li{margin:6px 0}
+.wiki-copy li::marker{color:#8ebee9}
+.wiki-copy a{color:#8ecbff;text-decoration:none}
+.wiki-copy a:hover{text-decoration:underline}
+.wiki-copy img{width:20px;height:auto;vertical-align:middle;margin:0}
+.wiki-copy figure{margin:12px auto;text-align:center}
+.wiki-copy figure img{width:auto;max-width:100%}
+.wiki-copy figcaption{font-size:13px;color:#b3c1d5}
+.wiki-copy .text-table{overflow:auto}
+.wiki-copy table{border-collapse:collapse;min-width:100%}
+.wiki-copy :is(td,th){border:1px solid #34465d;padding:6px 10px}
+.wiki-copy th{background:#233247}

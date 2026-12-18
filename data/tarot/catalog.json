@@ -1,0 +1,178 @@
+[
+  {
+    "name": "The Fool (0)",
+    "nameZh": "愚者",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Fool",
+    "id": "The&#95;Fool",
+    "image": "assets/shared/images/tarot-the-fool-1382e52a.webp",
+    "effect": "Creates a copy of the last <span class=\"hl-purple\"><b>Tarot</b></span> or <span class=\"hl-cyan\"><b>Planet</b></span> card used.\n<p>(<span class=\"mw-default-size tooltip-icon-24\" typeof=\"mw:File\"><img alt=\"Tarot The Fool\" src=\"assets/shared/images/tarot-the-fool-1382e52a.webp\"></span>&#32;<span class=\"\"><span class=\"hl-purple\"><b>The Fool</b></span></span> excluded)\n</p>"
+  },
+  {
+    "name": "The Magician (I)",
+    "nameZh": "魔術師",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Magician",
+    "id": "The&#95;Magician",
+    "image": "assets/shared/images/tarot-the-magician-f6f84a38.webp",
+    "effect": "Enhances <span class=\"hl-orange\"><b>2</b></span> selected cards to <span class=\"hl-orange\"><b>Lucky Cards</b></span>"
+  },
+  {
+    "name": "The High Priestess (II)",
+    "nameZh": "女祭司",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_High_Priestess",
+    "id": "The&#95;High&#95;Priestess",
+    "image": "assets/shared/images/tarot-the-high-priestess-b7cfe6d0.webp",
+    "effect": "Creates up to <span class=\"hl-orange\"><b>2</b></span> random <span class=\"hl-cyan\"><b>Planet</b></span> cards<br /><span style=\"color:#b1b1b1;\"><b>(Must have room)</b></span>"
+  },
+  {
+    "name": "The Empress (III)",
+    "nameZh": "皇后",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Empress",
+    "id": "The&#95;Empress",
+    "image": "assets/shared/images/tarot-the-empress-be2cac7a.webp",
+    "effect": "Enhances <span class=\"hl-orange\"><b>2</b></span> selected cards to <span class=\"hl-orange\"><b>Mult Cards</b></span>"
+  },
+  {
+    "name": "The Emperor (IV)",
+    "nameZh": "皇帝",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Emperor",
+    "id": "The&#95;Emperor",
+    "image": "assets/shared/images/tarot-the-emperor-3895adf1.webp",
+    "effect": "Creates up to <span class=\"hl-orange\"><b>2</b></span> random <span class=\"hl-purple\"><b>Tarot</b></span> cards<br /><span style=\"color:#b1b1b1;\"><b>(Must have room)</b></span>"
+  },
+  {
+    "name": "The Hierophant (V)",
+    "nameZh": "教皇",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Hierophant",
+    "id": "The&#95;Hierophant",
+    "image": "assets/shared/images/tarot-the-hierophant-f7cbf8b5.webp",
+    "effect": "Enhances <span class=\"hl-orange\"><b>2</b></span> selected cards to <span class=\"hl-orange\"><b>Bonus Cards</b></span>"
+  },
+  {
+    "name": "The Lovers (VI)",
+    "nameZh": "戀人",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Lovers",
+    "id": "The&#95;Lovers",
+    "image": "assets/shared/images/tarot-the-lovers-c90cf857.webp",
+    "effect": "Enhances <span class=\"hl-orange\"><b>1</b></span> selected card into a <span class=\"hl-orange\"><b>Wild Card</b></span>"
+  },
+  {
+    "name": "The Chariot (VII)",
+    "nameZh": "戰車",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Chariot",
+    "id": "The&#95;Chariot",
+    "image": "assets/shared/images/tarot-the-chariot-26a3956e.webp",
+    "effect": "Enhances <span class=\"hl-orange\"><b>1</b></span> selected card into a <span class=\"hl-orange\"><b>Steel Card</b></span>"
+  },
+  {
+    "name": "Justice (VIII)",
+    "nameZh": "正義",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#Justice",
+    "id": "Justice",
+    "image": "assets/tarot/images/tarot-justice-2cb6a8ba.webp",
+    "effect": "Enhances <span class=\"hl-orange\"><b>1</b></span> selected card into a <span class=\"hl-orange\"><b>Glass Card</b></span>"
+  },
+  {
+    "name": "The Hermit (IX)",
+    "nameZh": "隱士",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Hermit",
+    "id": "The&#95;Hermit",
+    "image": "assets/tarot/images/tarot-the-hermit-e32b0acc.webp",
+    "effect": "Doubles money<br /><span class=\"hl-grey\"><b>(Max of</b></span> <span class=\"hl-orange\"><b>$20</b></span><span class=\"hl-grey\"><b>)</b></span>"
+  },
+  {
+    "name": "The Wheel of Fortune (X)",
+    "nameZh": "幸運之輪",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Wheel_of_Fortune",
+    "id": "The&#95;Wheel&#95;of&#95;Fortune",
+    "image": "assets/shared/images/tarot-the-wheel-of-fortune-8b3ae23d.webp",
+    "effect": "<span class=\"hl-green\"><b>1 in 4</b></span> chance to add Foil, Holographic, or Polychrome edition to a random <span class=\"hl-orange\"><b>Joker</b></span>"
+  },
+  {
+    "name": "Strength (XI)",
+    "nameZh": "力量",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#Strength",
+    "id": "Strength",
+    "image": "assets/tarot/images/tarot-strength-c464e6e5.webp",
+    "effect": "Increases rank of up to <span class=\"hl-orange\"><b>2</b></span> selected cards by <span class=\"hl-orange\"><b>1</b></span><br /><i>(Rank order: A→2→3→4→5→6→7→8→9→10→J→Q→K→A)</i>"
+  },
+  {
+    "name": "The Hanged Man (XII)",
+    "nameZh": "吊人",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Hanged_Man",
+    "id": "The&#95;Hanged&#95;Man",
+    "image": "assets/tarot/images/tarot-the-hanged-man-fda6effd.webp",
+    "effect": "Destroys up to <span class=\"hl-orange\"><b>2</b></span> selected cards"
+  },
+  {
+    "name": "Death (XIII)",
+    "nameZh": "死神",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#Death",
+    "id": "Death",
+    "image": "assets/shared/images/tarot-death-e7e94b35.webp",
+    "effect": "Select <span class=\"hl-orange\"><b>2</b></span> cards, convert the <span class=\"hl-orange\"><b>left</b></span> card into the <span class=\"hl-orange\"><b>right</b></span> card<br /><span class=\"hl-gray\"><b>(Drag to rearrange)</b></span>"
+  },
+  {
+    "name": "Temperance (XIV)",
+    "nameZh": "節制",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#Temperance",
+    "id": "Temperance",
+    "image": "assets/tarot/images/tarot-temperance-a1508a5f.webp",
+    "effect": "Gives the total sell value of all current Jokers<br /><span class=\"hl-grey\"><b>(Max of</b></span> <span class=\"hl-orange\"><b>$50</b></span><span class=\"hl-grey\"><b>)</b></span>"
+  },
+  {
+    "name": "The Devil (XV)",
+    "nameZh": "惡魔",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Devil",
+    "id": "The&#95;Devil",
+    "image": "assets/shared/images/tarot-the-devil-07e3b11c.webp",
+    "effect": "Enhances <span class=\"hl-orange\"><b>1</b></span> selected card into a <span class=\"hl-orange\"><b>Gold Card</b></span>"
+  },
+  {
+    "name": "The Tower (XVI)",
+    "nameZh": "高塔",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Tower",
+    "id": "The&#95;Tower",
+    "image": "assets/shared/images/tarot-the-tower-8f17ca58.webp",
+    "effect": "Enhances <span class=\"hl-orange\"><b>1</b></span> selected card into a <span class=\"hl-orange\"><b>Stone Card</b></span>"
+  },
+  {
+    "name": "The Star (XVII)",
+    "nameZh": "星星",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Star",
+    "id": "The&#95;Star",
+    "image": "assets/tarot/images/tarot-the-star-e5f09180.webp",
+    "effect": "Converts up to <span class=\"hl-orange\"><b>3</b></span> selected cards to <span aria-hidden=\"true\" class=\"suit-icon ink-diamond\">♦︎</span><span class=\"ink-diamond\"><b>&#160;Diamonds</b></span>"
+  },
+  {
+    "name": "The Moon (XVIII)",
+    "nameZh": "月亮",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Moon",
+    "id": "The&#95;Moon",
+    "image": "assets/tarot/images/tarot-the-moon-04f1a074.webp",
+    "effect": "Converts up to <span class=\"hl-orange\"><b>3</b></span> selected cards to <span aria-hidden=\"true\" class=\"suit-icon ink-club\">♣︎</span><span class=\"ink-club\"><b>&#160;Clubs</b></span>"
+  },
+  {
+    "name": "The Sun (XIX)",
+    "nameZh": "太陽",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_Sun",
+    "id": "The&#95;Sun",
+    "image": "assets/tarot/images/tarot-the-sun-300df7f7.webp",
+    "effect": "Converts up to <span class=\"hl-orange\"><b>3</b></span> selected cards to <span aria-hidden=\"true\" class=\"suit-icon ink-heart\">♥︎</span><span class=\"ink-heart\"><b>&#160;Hearts</b></span>"
+  },
+  {
+    "name": "Judgement (XX)",
+    "nameZh": "審判",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#Judgement",
+    "id": "Judgement",
+    "image": "assets/shared/images/tarot-judgement-211cc7e3.webp",
+    "effect": "Creates a random <span class=\"hl-orange\"><b>Joker</b></span> card (without in-run stickers)<br /><span style=\"color:#b1b1b1;\"><b>(Must have room)</b></span>"
+  },
+  {
+    "name": "The World (XXI)",
+    "nameZh": "世界",
+    "url": "https://balatrogame.fandom.com/wiki/Tarot_Cards#The_World",
+    "id": "The&#95;World",
+    "image": "assets/tarot/images/tarot-the-world-719603c8.webp",
+    "effect": "Converts up to <span class=\"hl-orange\"><b>3</b></span> selected cards to <span aria-hidden=\"true\" class=\"suit-icon ink-spade\">♠︎</span><span class=\"ink-spade\"><b>&#160;Spades</b></span>"
+  }
+]

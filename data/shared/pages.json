@@ -1,0 +1,247 @@
+[
+  {
+    "file": "Blinds_and_Antes.html",
+    "slug": "blinds-and-antes",
+    "title": "Balatro · Blinds &amp; Antes",
+    "styles": [
+      "assets/shared/catalog.css",
+      "assets/shared/wiki.css",
+      "assets/shared/navigation.css",
+      "assets/shared/mobile.css",
+      "assets/shared/scroll.css",
+      "assets/shared/layout.css",
+      "assets/shared/menu.css"
+    ],
+    "scripts": [
+      "assets/shared/menu.js"
+    ]
+  },
+  {
+    "file": "Booster_Packs.html",
+    "slug": "booster-packs",
+    "title": "Balatro · Booster Packs",
+    "styles": [
+      "assets/shared/catalog.css",
+      "assets/shared/wiki.css",
+      "assets/booster-packs/booster-packs.css",
+      "assets/shared/navigation.css",
+      "assets/shared/mobile.css",
+      "assets/shared/scroll.css",
+      "assets/shared/layout.css",
+      "assets/shared/menu.css"
+    ],
+    "scripts": [
+      "assets/shared/menu.js"
+    ]
+  },
+  {
+    "file": "Card_Modifiers.html",
+    "slug": "card-modifiers",
+    "title": "Balatro · Card Modifiers",
+    "styles": [
+      "assets/shared/catalog.css",
+      "assets/shared/wiki.css",
+      "assets/shared/navigation.css",
+      "assets/shared/mobile.css",
+      "assets/shared/scroll.css",
+      "assets/shared/layout.css",
+      "assets/shared/menu.css"
+    ],
+    "scripts": [
+      "assets/shared/menu.js"
+    ]
+  },
+  {
+    "file": "Decks.html",
+    "slug": "decks",
+    "title": "Balatro · Decks",
+    "styles": [
+      "assets/shared/catalog.css",
+      "assets/shared/wiki.css",
+      "assets/shared/navigation.css",
+      "assets/shared/mobile.css",
+      "assets/shared/scroll.css",
+      "assets/shared/layout.css",
+      "assets/shared/menu.css"
+    ],
+    "scripts": [
+      "assets/shared/menu.js"
+    ]
+  },
+  {
+    "file": "Jokers.html",
+    "slug": "jokers",
+    "title": "Balatro · Jokers",
+    "styles": [
+      "assets/jokers/jokers.css",
+      "assets/jokers/gallery.css",
+      "assets/shared/navigation.css",
+      "assets/shared/mobile.css",
+      "assets/shared/scroll.css",
+      "assets/shared/layout.css",
+      "assets/shared/menu.css",
+      "assets/jokers/filters.css",
+      "assets/shared/card-layout.css"
+    ],
+    "scripts": [
+      "assets/shared/menu.js",
+      "assets/jokers/jokers.js"
+    ]
+  },
+  {
+    "file": "Planet.html",
+    "slug": "planet",
+    "title": "Balatro · Planet Cards",
+    "styles": [
+      "assets/shared/catalog.css",
+      "assets/planet/planet.css",
+      "assets/shared/card-links.css",
+      "assets/shared/search.css",
+      "assets/shared/search-layout.css",
+      "assets/shared/navigation.css",
+      "assets/shared/mobile.css",
+      "assets/shared/scroll.css",
+      "assets/shared/layout.css",
+      "assets/shared/menu.css",
+      "assets/shared/card-layout.css"
+    ],
+    "scripts": [
+      "assets/shared/menu.js",
+      "assets/shared/search.js"
+    ]
+  },
+  {
+    "file": "Poker_Hands.html",
+    "slug": "poker-hands",
+    "title": "Balatro · Poker Hands",
+    "styles": [
+      "assets/shared/catalog.css",
+      "assets/shared/wiki.css",
+      "assets/shared/navigation.css",
+      "assets/shared/mobile.css",
+      "assets/shared/scroll.css",
+      "assets/shared/layout.css",
+      "assets/shared/menu.css"
+    ],
+    "scripts": [
+      "assets/shared/menu.js"
+    ]
+  },
+  {
+    "file": "Spectral.html",
+    "slug": "spectral",
+    "title": "Balatro · Spectral Cards",
+    "styles": [
+      "assets/shared/catalog.css",
+      "assets/shared/card-links.css",
+      "assets/shared/search.css",
+      "assets/shared/search-layout.css",
+      "assets/shared/navigation.css",
+      "assets/shared/mobile.css",
+      "assets/shared/scroll.css",
+      "assets/shared/layout.css",
+      "assets/shared/menu.css",
+      "assets/shared/card-layout.css",
+      "assets/spectral/spectral.css"
+    ],
+    "scripts": [
+      "assets/shared/menu.js",
+      "assets/shared/search.js"
+    ]
+  },
+  {
+    "file": "Stakes.html",
+    "slug": "stakes",
+    "title": "Balatro · Stakes",
+    "styles": [
+      "assets/shared/catalog.css",
+      "assets/shared/wiki.css",
+      "assets/shared/navigation.css",
+      "assets/shared/mobile.css",
+      "assets/shared/scroll.css",
+      "assets/shared/layout.css",
+      "assets/shared/menu.css"
+    ],
+    "scripts": [
+      "assets/shared/menu.js"
+    ]
+  },
+  {
+    "file": "Tags.html",
+    "slug": "tags",
+    "title": "Balatro · Tags",
+    "styles": [
+      "assets/shared/catalog.css",
+      "assets/shared/wiki.css",
+      "assets/shared/navigation.css",
+      "assets/shared/mobile.css",
+      "assets/shared/scroll.css",
+      "assets/shared/layout.css",
+      "assets/shared/menu.css"
+    ],
+    "scripts": [
+      "assets/shared/menu.js"
+    ]
+  },
+  {
+    "file": "Tarot.html",
+    "slug": "tarot",
+    "title": "Balatro · Tarot Cards",
+    "styles": [
+      "assets/shared/catalog.css",
+      "assets/tarot/tarot.css",
+      "assets/shared/card-links.css",
+      "assets/shared/search.css",
+      "assets/shared/search-layout.css",
+      "assets/shared/navigation.css",
+      "assets/shared/mobile.css",
+      "assets/shared/scroll.css",
+      "assets/shared/layout.css",
+      "assets/shared/menu.css",
+      "assets/shared/card-layout.css"
+    ],
+    "scripts": [
+      "assets/shared/menu.js",
+      "assets/shared/search.js"
+    ]
+  },
+  {
+    "file": "The_Shop.html",
+    "slug": "the-shop",
+    "title": "Balatro · The Shop",
+    "styles": [
+      "assets/shared/catalog.css",
+      "assets/shared/wiki.css",
+      "assets/shared/navigation.css",
+      "assets/shared/mobile.css",
+      "assets/shared/scroll.css",
+      "assets/shared/layout.css",
+      "assets/shared/menu.css"
+    ],
+    "scripts": [
+      "assets/shared/menu.js"
+    ]
+  },
+  {
+    "file": "Vouchers.html",
+    "slug": "vouchers",
+    "title": "Balatro · Vouchers",
+    "styles": [
+      "assets/shared/catalog.css",
+      "assets/vouchers/vouchers.css",
+      "assets/shared/card-links.css",
+      "assets/shared/search.css",
+      "assets/shared/search-layout.css",
+      "assets/shared/navigation.css",
+      "assets/shared/mobile.css",
+      "assets/shared/scroll.css",
+      "assets/shared/layout.css",
+      "assets/shared/menu.css",
+      "assets/shared/card-layout.css"
+    ],
+    "scripts": [
+      "assets/shared/menu.js",
+      "assets/vouchers/vouchers.js"
+    ]
+  }
+]

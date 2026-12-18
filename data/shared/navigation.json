@@ -1,0 +1,58 @@
+{
+  "bar": [
+    {
+      "file": "Jokers.html",
+      "label": "Jokers"
+    },
+    {
+      "file": "Tarot.html",
+      "label": "Tarot"
+    },
+    {
+      "file": "Planet.html",
+      "label": "Planet"
+    },
+    {
+      "file": "Spectral.html",
+      "label": "Spectral"
+    }
+  ],
+  "menu": [
+    {
+      "file": "Vouchers.html",
+      "label": "Vouchers"
+    },
+    {
+      "file": "Booster_Packs.html",
+      "label": "Booster Packs"
+    },
+    {
+      "file": "Decks.html",
+      "label": "Decks"
+    },
+    {
+      "file": "Poker_Hands.html",
+      "label": "Poker Hands"
+    },
+    {
+      "file": "Card_Modifiers.html",
+      "label": "Card Modifiers"
+    },
+    {
+      "file": "The_Shop.html",
+      "label": "The Shop"
+    },
+    {
+      "file": "Stakes.html",
+      "label": "Stakes"
+    },
+    {
+      "file": "Blinds_and_Antes.html",
+      "label": "Blinds & Antes"
+    },
+    {
+      "file": "Tags.html",
+      "label": "Tags"
+    }
+  ]
+}
