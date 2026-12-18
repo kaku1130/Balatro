@@ -71,8 +71,28 @@ function render(page) {
   ].join('\n')
 }
 
-if (require.main === module) {
-  for (const page of pages) fs.writeFileSync(path.join(root, page.file), render(page))
-  console.log('Built ' + pages.length + ' pages.')
+function renderIndex() {
+  const nav = header('Jokers.html').replace(/href="([A-Za-z_]+)\.html"/g,
+    (_, key) => 'href="#' + key + '" data-file="' + key + '.html"')
+  const styles = ['index/index', 'shared/navigation', 'shared/mobile', 'shared/scroll', 'shared/menu']
+  return [
+    '<!doctype html>', '<html lang="zh-Hant">', '<head>',
+    '<meta charset="utf-8">',
+    '<meta name="viewport" content="width=device-width,initial-scale=1">',
+    '<title>Balatro</title>',
+    ...styles.map(name => '<link rel="stylesheet" href="assets/' + name + '.css">'),
+    '</head>', '<body>', nav,
+    '<main id="catalog"></main>',
+    '<noscript>請開啟 JavaScript 或直接瀏覽 <a href="Jokers.html">Jokers</a>。</noscript>',
+    '<script src="assets/shared/menu.js"></script>',
+    '<script src="assets/index/index.js"></script>',
+    '</body>', '</html>', ''
+  ].join('\n')
 }
-module.exports = { pages, render, read, root }
+
+if (require.main === module) {
+  fs.writeFileSync(path.join(root, 'index.html'), renderIndex())
+  for (const page of pages) fs.writeFileSync(path.join(root, page.file), render(page))
+  console.log('Built index.html and ' + pages.length + ' pages.')
+}
+module.exports = { pages, render, renderIndex, read, root }

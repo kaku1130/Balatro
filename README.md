@@ -1,11 +1,12 @@
 # Balatro
 
-從 [Jokers](Jokers.html) 或根目錄任一 HTML 開始瀏覽。離線使用時，請將所有 HTML 和 assets/ 放在同一層，保留 assets/ 的子目錄。前往 Fandom 的外部連結需要網路。
+從 [共用導覽首頁](index.html) 開始瀏覽，預設顯示 Jokers。切換分類會保留已開啟頁面的搜尋、篩選與捲動位置。可使用瀏覽器的上一頁、下一頁，或直接開啟各分類 HTML。離線使用時，請將所有 HTML 和 assets/ 放在同一層，保留 assets/ 的子目錄。前往 Fandom 的外部連結需要網路。
 
 ## 目錄
 
 | 路徑 | 內容 |
 | --- | --- |
+| assets/index/ | 共用首頁的導覽切換及內容區樣式 |
 | assets/shared/ | 共用導覽列、搜尋、捲軸、版面樣式與共用圖片 |
 | assets/頁名/ | 各頁專用的 images/、CSS 或瀏覽器 JavaScript |
 | data/shared/navigation.json | 主導覽列和漢堡選單的名稱、順序及網址 |

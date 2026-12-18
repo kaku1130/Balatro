@@ -3,3 +3,4 @@ html,body{overflow:hidden;height:100%;scroll-padding-top:0}
 body{display:flex;flex-direction:column;height:100dvh}
 body>header{flex:none;width:100%;position:relative}
 .page-scroll{flex:1 1 auto;min-height:0;width:100%;overflow:auto;scrollbar-gutter:stable both-edges;scroll-padding-top:14px}
+body>header[hidden]{display:none}

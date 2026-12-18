@@ -1,8 +1,15 @@
 const assert = require('node:assert/strict')
 const fs = require('node:fs')
 const path = require('node:path')
-const { pages, read, render, root } = require('./build.cjs')
+const { pages, read, render, renderIndex, root } = require('./build.cjs')
 const files = new Set(pages.map(page => page.file))
+const index = read('index.html')
+assert.equal(index, renderIndex())
+assert.deepEqual(new Set([...index.matchAll(/data-file="([^"]+)"/g)].map(m => m[1])), files)
+for (const [, file] of index.matchAll(/(?:href|src)="(assets\/[^"]+)"/g)) {
+  assert(fs.existsSync(path.join(root, file)), file)
+  if (file.endsWith('.js')) new Function(read(file))
+}
 const images = new Set()
 for (const page of pages) {
   const html = read(page.file)
@@ -34,4 +41,4 @@ for (const page of pages) {
     }
   }
 }
-console.log('Verified ' + pages.length + ' pages and ' + images.size + ' local images.')
+console.log('Verified index.html and ' + pages.length + ' pages and ' + images.size + ' local images.')
